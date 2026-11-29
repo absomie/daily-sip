@@ -1,0 +1,143 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T03:52:17.953122+00:00",
+  "mode": "ai",
+  "stories": [
+    {
+      "category": "Politics & World",
+      "title": "Google halts 'illegal construction' of Belgian AI data centre",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-29T02:28:05+00:00",
+      "summary": "Google had to freeze construction on a Belgian facility after local authorities accused it of building illegally. The company reportedly kept working even after officials rejected its plan to use river water for cooling. Rising concerns from residents and environmental groups have now pushed the dispute into court.",
+      "why_it_matters": "Tech giants are facing growing resistance as high-tech infrastructure strains local environmental resources.",
+      "uncertainty": "It remains unclear how the courts will resolve the permit dispute during the upcoming hearing.",
+      "background": "Data centers are physical facilities packed with servers that power internet services and artificial intelligence applications. Rapid growth in AI has led to a worldwide surge in constructing these power-intensive facilities.",
+      "jargon": [
+        {
+          "term": "Data centre",
+          "meaning": "A facility housing computer servers that store, process, and manage digital information."
+        },
+        {
+          "term": "Planning permission",
+          "meaning": "Formal authorization from local authorities required before constructing or modifying buildings."
+        }
+      ],
+      "views": [
+        "Critics say building without valid permits disrespects local residents, the law, and environmental needs.",
+        "Google says it has operated in the country for years and remains committed to complying with local laws."
+      ],
+      "importance": "worth-knowing"
+    },
+    {
+      "category": "Politics & World",
+      "title": "Victorian election 2026 live results: NSW Labor reacts to Victorian ‘wake up call’ as treasurer says ‘any government can go from landside to landfill in short time’",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
+      "published": "2026-11-29T03:30:19+00:00",
+      "summary": "After 12 years in power, Victoria’s ruling Labor party suffered a historic election defeat to the Coalition. Voters frustrated by living costs and rising crime unexpectedly swung support to minor parties like One Nation. The surprising loss has alarmed Labor officials in neighboring states.",
+      "why_it_matters": "Voters punished a long-standing government over cost-of-living concerns, sending shockwaves to neighboring state leaders.",
+      "uncertainty": "Final seat tallies in several close races remain unconfirmed while election officials recalculate multi-candidate preference counts.",
+      "background": "State elections in Australia allow voters to choose local representatives and decide which political party forms the regional government. Victoria's Labor government had been in office for over a decade prior to this vote.",
+      "jargon": [
+        {
+          "term": "Two-candidate preferred vote",
+          "meaning": "An Australian election counting method that narrows the final vote down to the two leading candidates."
+        },
+        {
+          "term": "Preferences",
+          "meaning": "In ranked voting systems, choices showing which secondary candidates a voter supports if their top pick loses."
+        }
+      ],
+      "views": [
+        "Labor officials say voters were angry over living costs, crime, and the slow pace of public school funding.",
+        "Outgoing Labor MPs say the public voted for change after more than a decade of Labor leadership."
+      ],
+      "importance": "worth-knowing"
+    },
+    {
+      "category": "Tech",
+      "title": "Pensions and benefits services still down after 'cyber incident'",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-28T16:01:09+00:00",
+      "summary": "Security experts suspect hackers triggered a sudden shutdown of vital UK benefit systems. Officials turned off online portals to block potential data theft, disrupting access for welfare recipients. The government promises that normal daily payments will continue and users will not face late penalties.",
+      "why_it_matters": "A major system shutdown threatens essential financial support for millions of vulnerable citizens.",
+      "uncertainty": "It remains unconfirmed whether hackers officially breached the system or stole any private personal data.",
+      "background": "The Department for Work and Pensions manages essential financial aid, such as pensions and Universal Credit, for UK residents. Many government services rely on aging digital infrastructure, raising ongoing concerns about cybersecurity vulnerabilities.",
+      "jargon": [
+        {
+          "term": "Legacy systems",
+          "meaning": "Outdated computer software or hardware that remains in use despite newer technology existing."
+        },
+        {
+          "term": "Universal Credit",
+          "meaning": "A UK government benefit payment created to assist individuals with low incomes or living costs."
+        }
+      ],
+      "views": [],
+      "importance": "must-know"
+    },
+    {
+      "category": "Money",
+      "title": "Being scammed is 'such a challenge to overcome'",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2n8px3rko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-28T15:05:00+00:00",
+      "summary": "Just two income tax scams recently stripped Jersey residents of £1.69m total. Overall, fraudsters have reportedly stolen over £5.7m from the island this year. Victims report that the lasting distress makes it difficult to trust routine phone calls.",
+      "why_it_matters": "Scammers are using increasingly sophisticated tactics, threatening retirement funds and everyday savings.",
+      "uncertainty": "Authorities note that total financial losses are likely higher since many victims never report scams.",
+      "background": "Fraudsters use tactics ranging from fake bank phone calls to emails impersonating police officers. Security organizations are urging communities to stay vigilant as scammers adopt faster, nimbler technologies.",
+      "jargon": [
+        {
+          "term": "phishing",
+          "meaning": "Fake emails or messages designed to trick people into revealing sensitive personal details."
+        }
+      ],
+      "views": [],
+      "importance": "must-know"
+    },
+    {
+      "category": "Money",
+      "title": "Department for Work and Pensions confirms cyber-attack on its systems",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services",
+      "published": "2026-11-28T20:00:47+00:00",
+      "summary": "Unauthorised access forced the UK government to take its public benefit and pension services offline. Officials say regular payments are continuing as normal, with no evidence that personal data was stolen. However, public portals remain down, leaving claimants unable to manage accounts or request emergency funds.",
+      "why_it_matters": "Millions rely on these portals for essential income, making system outages a serious issue for vulnerable citizens.",
+      "uncertainty": "Authorities are still investigating the precise cause of the breach and who was behind it.",
+      "background": "The Department for Work and Pensions manages state support, disability benefits, and pensions for UK residents. Government agencies increasingly rely on digital portals to handle everyday claims and schedule appointments. This outage follows a wave of recent cyber incidents affecting businesses and supply chains across Europe.",
+      "jargon": [
+        {
+          "term": "universal credit",
+          "meaning": "A UK government payment system that provides financial support for living costs and low incomes."
+        },
+        {
+          "term": "sanction",
+          "meaning": "A penalty that reduces or stops benefit payments if someone fails to meet required terms."
+        }
+      ],
+      "views": [],
+      "importance": "worth-knowing"
+    },
+    {
+      "category": "Thailand & Asia",
+      "title": "Release SSO files, Pheu Thai says",
+      "source": "Bangkok Post",
+      "url": "https://www.bangkokpost.com/thailand/general/3362919/release-sso-files-pheu-thai-says",
+      "published": "2026-11-28T22:20:00+00:00",
+      "summary": "",
+      "why_it_matters": "",
+      "uncertainty": "",
+      "background": "",
+      "jargon": [],
+      "views": [],
+      "importance": "just-for-fun"
+    }
+  ],
+  "briefing": {
+    "big_picture": "Today's updates focus on public services and digital safety, as cyber disruptions temporarily take UK benefit portals offline while financial scam warnings highlight growing risks. Meanwhile, local disputes have paused a major tech project in Belgium, and election results in Australia are causing political ripples.",
+    "top_pick": 2,
+    "top_pick_why": "It is important to be aware that while regular UK benefit payments are continuing, online portals are temporarily shut down following a cyber incident."
+  }
+}
