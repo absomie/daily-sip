@@ -1,0 +1,138 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T03:59:50.789911+00:00",
+  "mode": "ai",
+  "stories": [
+    {
+      "category": "Politics & World",
+      "title": "Kim Jong Un to visit China, says state media",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T03:37:32+00:00",
+      "summary": "North Korean leader Kim Jong Un will visit China soon for talks with Xi Jinping. The trip follows North Korea showcasing atomic warheads to build leverage before potential negotiations. Kim may be eager to hear outcomes from recent discussions among world leaders.",
+      "why_it_matters": "North Korea is strengthening ties with China while signaling leverage for potential nuclear talks with Washington.",
+      "uncertainty": "State media has not made public the exact dates or specific details of Kim's visit.",
+      "background": "Relations between the United States and North Korea have remained tense over nuclear disarmament efforts. Past diplomatic talks collapsed without a deal, prompting North Korea to further expand its missile and nuclear capabilities.",
+      "jargon": [
+        {
+          "term": "denuclearisation",
+          "meaning": "The process of removing or dismantling a nation's nuclear weapons arsenal."
+        },
+        {
+          "term": "trilateral talks",
+          "meaning": "High-level diplomatic meetings involving representatives from three separate countries."
+        }
+      ],
+      "views": [
+        "Some analysts say North Korea displayed weapons to build leverage ahead of potential talks with Washington.",
+        "One specialist says China has limited ability to mediate due to the significant gap between positions."
+      ],
+      "importance": "worth-knowing"
+    },
+    {
+      "category": "Politics & World",
+      "title": "Right-wing figures hail Spain election as Le Pen celebrates ‘patriotic wave’ sweeping Europe",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/nov/30/right-wing-figures-hail-spain-election-results-pp-vox-win-europe",
+      "published": "2026-11-30T03:17:40+00:00",
+      "summary": "Right-wing political figures across Europe are celebrating a massive election victory for conservative parties in Spain. The outcome ended eight years of rule by Socialist prime minister Pedro Sánchez amid a record voter turnout. Nationalist leaders hail the result as proof of a growing patriotic movement sweeping the European continent.",
+      "why_it_matters": "Spain's conservative shift signals a political change that could reshape European policies and alliance dynamics.",
+      "uncertainty": "",
+      "background": "Spain recently held a general election where the incumbent prime minister lost power after leading the government. Right-wing parties gained significant support, reflecting growing European debates over immigration, national sovereignty, and economic policy.",
+      "jargon": [
+        {
+          "term": "Patriots for Europe",
+          "meaning": "A right-wing political alliance within the European Parliament."
+        },
+        {
+          "term": "European Commission",
+          "meaning": "The executive branch of the European Union responsible for proposing and enforcing policy."
+        }
+      ],
+      "views": [
+        "Supporters say the election result marks a necessary patriotic wave that will protect borders, workers, and national identity.",
+        "Critics say the defeat of progressive leadership is a cataclysmic shift that opens the door to far-right influence."
+      ],
+      "importance": "worth-knowing"
+    },
+    {
+      "category": "Tech",
+      "title": "Pensions and benefits services still down after 'cyber incident'",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-28T16:01:09+00:00",
+      "summary": "Experts suspect hackers forced the UK government to take its online welfare services offline. Officials shut down the portals as a precaution, leaving citizens unable to manage their benefits. The government insists normal payments will continue despite reports of delays.",
+      "why_it_matters": "Essential government systems went dark, leaving vulnerable people worried about their income and bill payments.",
+      "uncertainty": "Officials have not yet confirmed the exact cause of the outage or if hackers successfully breached systems.",
+      "background": "The Department for Work and Pensions manages financial support for millions of citizens. Much of the government's online infrastructure relies on aging computer systems that require constant maintenance to stay secure.",
+      "jargon": [
+        {
+          "term": "Legacy systems",
+          "meaning": "Outdated computer hardware or software that remains in active use."
+        },
+        {
+          "term": "Universal Credit",
+          "meaning": "A UK government financial support payment designed to help with living costs."
+        }
+      ],
+      "views": [],
+      "importance": "must-know"
+    },
+    {
+      "category": "Money",
+      "title": "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T00:02:13+00:00",
+      "summary": "Graduates working at the exact same company still face a 6% pay gap based on their background. Ten years after finishing university, that income divide widens to 13% among peers with identical degrees. Researchers attribute this divide to unwritten workplace rules, family networks, and class discrimination.",
+      "why_it_matters": "A university degree does not eliminate the income gap between wealthy and disadvantaged students.",
+      "uncertainty": "It is not fully clear which specific factors, such as family networks or accent bias, contribute most to the gap.",
+      "background": "Higher education is often seen as a way to boost social mobility and equalize career opportunities. However, professional hurdles and differences in support can continue to influence lifetime earnings well after graduation.",
+      "jargon": [
+        {
+          "term": "social capital",
+          "meaning": "The personal networks and social connections that can help someone succeed in their career."
+        },
+        {
+          "term": "STEM",
+          "meaning": "An acronym for academic fields covering science, technology, engineering, and mathematics."
+        }
+      ],
+      "views": [],
+      "importance": "must-know"
+    },
+    {
+      "category": "Money",
+      "title": "Ella Baron on Andy Burnham and Rosebank – cartoon",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/commentisfree/picture/2026/nov/29/ella-baron-andy-burnham-rosebank-cartoon-north-sea-oilfield",
+      "published": "2026-11-29T18:05:26+00:00",
+      "summary": "",
+      "why_it_matters": "",
+      "uncertainty": "",
+      "background": "",
+      "jargon": [],
+      "views": [],
+      "importance": "just-for-fun"
+    },
+    {
+      "category": "Thailand & Asia",
+      "title": "Regulator tightens controls for drones, humanoid robots",
+      "source": "Bangkok Post",
+      "url": "https://www.bangkokpost.com/business/general/3363534/regulator-tightens-controls-for-drones-humanoid-robots",
+      "published": "2026-11-30T01:10:00+00:00",
+      "summary": "",
+      "why_it_matters": "",
+      "uncertainty": "",
+      "background": "",
+      "jargon": [],
+      "views": [],
+      "importance": "worth-knowing"
+    }
+  ],
+  "briefing": {
+    "big_picture": "Today's headlines cover significant global shifts, from election results in Europe to high-level diplomatic talks planned in Asia. Meanwhile, key reports highlight disruptions to online public services and ongoing pay gaps in the workplace.",
+    "top_pick": 3,
+    "top_pick_why": "This research reveals how a graduate's background can lead to a lasting income divide, even when working at the exact same company."
+  }
+}
