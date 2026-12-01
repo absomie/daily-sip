@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T04:54:13.444791+00:00",
+  "mode": "ai",
+  "stories": [
+    {
+      "category": "Politics & World",
+      "title": "Pregnant inmate who took police vehicle recaptured in New Mexico",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy9prq22jgo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-01T03:34:54+00:00",
+      "summary": "A pregnant inmate wearing a black wig was recaptured five days after stealing a police vehicle in New Mexico. She reportedly snatched the patrol car when transport officers stopped for food following a medical appointment. She now faces additional charges including motor vehicle theft and evidence tampering.",
+      "why_it_matters": "a routine medical transport ended in a search after an inmate drove off in a police car.",
+      "uncertainty": "It remains unstated how the inmate managed to gain control of the police vehicle during the stop.",
+      "background": "Inmates undergoing medical care outside prison facilities are transported under law enforcement escort. Secure protocols are meant to prevent escapes during transit and public stops.",
+      "jargon": [
+        {
+          "term": "prenatal appointment",
+          "meaning": "A medical checkup during pregnancy to monitor the health of the mother and unborn child."
+        },
+        {
+          "term": "harbouring a felon",
+          "meaning": "The crime of knowingly hiding or assisting a person who is wanted for a serious offense."
+        }
+      ],
+      "views": [],
+      "importance": "just-for-fun"
+    },
+    {
+      "category": "Politics & World",
+      "title": "Celebrity-backed protesters march to protect Adelaide parklands as MotoGP tree felling begins",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/environment/2026/dec/01/cate-blanchett-sia-paul-kelly-celebs-march-adelaide-motogp-tree-felling",
+      "published": "2026-12-01T04:22:29+00:00",
+      "summary": "Celebrities including Cate Blanchett are protesting the South Australian government's removal of 288 trees in historic parklands. The city is clearing the green space for an international motorcycle racetrack. Demonstrators temporarily blocked city traffic after legal challenges failed to stop the construction.",
+      "why_it_matters": "Communities are pushing back when governments clear historic urban forests for major commercial developments.",
+      "uncertainty": "",
+      "background": "Adelaide's parklands surround the city center and serve as protected green spaces for public recreation and urban wildlife. Governments sometimes redevelop these public lands to host major events, sparking debate over environmental preservation versus economic growth.",
+      "jargon": [
+        {
+          "term": "biodiversity",
+          "meaning": "The variety of plant and animal life living in a specific habitat or environment."
+        },
+        {
+          "term": "tree canopy",
+          "meaning": "The layer of leaves and branches formed by mature trees when viewed from above."
+        }
+      ],
+      "views": [
+        "Supporters say the redevelopment creates exciting community facilities and promises ten new trees for every tree removed.",
+        "Critics say clearing mature trees damages local wildlife habitat and bypasses normal public planning processes."
+      ],
+      "importance": "just-for-fun"
+    },
+    {
+      "category": "Tech",
+      "title": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-01T00:04:39+00:00",
+      "summary": "Donald Trump personally intervened to reinstate Nvidia's chief executive after an affair scandal. The company originally started out by creating specialized graphics microchips for video games. Soaring global demand for artificial intelligence hardware eventually transformed it into a multi-trillion-dollar powerhouse.",
+      "why_it_matters": "Nvidia's specialized hardware powered the global artificial intelligence boom, driving its massive corporate growth.",
+      "uncertainty": "Investors are concerned that artificial intelligence technology may fail to live up to its full potential.",
+      "background": "Artificial intelligence requires vast computational power to process information and run complex models. Nvidia shifted its focus from gaming graphics to building the hardware needed to handle these heavy computing workloads.",
+      "jargon": [
+        {
+          "term": "GPU",
+          "meaning": "A specialized microchip capable of handling complex mathematical calculations very quickly."
+        },
+        {
+          "term": "Data centre",
+          "meaning": "A centralized facility housing networked computer servers used to store and process large datasets."
+        }
+      ],
+      "views": [],
+      "importance": "worth-knowing"
+    },
+    {
+      "category": "Money",
+      "title": "US issues rare warning over risks of doing business in China",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-01T01:55:03+00:00",
+      "summary": "Washington warned American firms that new Chinese rules have severely degraded the local business environment. The advisory points to threats against supply chains and restrictions on technology transfers. Meanwhile, Beijing announced export restrictions on advanced dual-use robots.",
+      "why_it_matters": "Rising friction between the two global powers is creating major hurdles for international business.",
+      "uncertainty": "The Chinese embassy in Washington has not yet provided a comment on the warning.",
+      "background": "The United States and China are major economic rivals competing for dominance in technology and global trade. In recent years, both nations have increasingly used tariffs and regulations to safeguard their national security and domestic markets.",
+      "jargon": [
+        {
+          "term": "Dual-use items",
+          "meaning": "Products or technologies designed for commercial use that can also serve military purposes."
+        },
+        {
+          "term": "Supply chain",
+          "meaning": "The entire network of companies, resources, and activities involved in creating and delivering a product."
+        }
+      ],
+      "views": [],
+      "importance": "must-know"
+    },
+    {
+      "category": "Money",
+      "title": "Ticket resale websites to face huge fines as Burnham fast-tracks touting legislation",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/money/2026/dec/01/touting-legislation-ticket-resale-websites-fines",
+      "published": "2026-12-01T00:01:07+00:00",
+      "summary": "Major ticket resale platforms could face fines reaching 10% of their global revenue under proposed UK rules. A fast-tracked bill aims to ban selling live event tickets above face value. The legislation specifically targets secondary sites that profit from extreme markups.",
+      "why_it_matters": "The UK wants to stop secondary ticket platforms from charging fans exorbitant price markups.",
+      "uncertainty": "It is unconfirmed whether enforcing a ban on for-profit resales will lead to an increase in ticket fraud.",
+      "background": "Ticket touts frequently buy up large batches of popular event tickets to resell them at extreme markups. Secondary platforms take a cut of those profits, making live shows unaffordable for average fans.",
+      "jargon": [
+        {
+          "term": "Ticket touting",
+          "meaning": "Buying event tickets with the intention of reselling them at highly inflated prices for profit."
+        },
+        {
+          "term": "Face value",
+          "meaning": "The original official price set for a ticket before any resale markups are added."
+        }
+      ],
+      "views": [],
+      "importance": "must-know"
+    },
+    {
+      "category": "Thailand & Asia",
+      "title": "'Truck power' convoy moving to inner ring road, demand diesel price cap",
+      "source": "Bangkok Post",
+      "url": "https://www.bangkokpost.com/thailand/general/3364290/truck-power-convoy-moving-to-inner-ring-road-demand-diesel-price-cap",
+      "published": "2026-12-01T04:07:00+00:00",
+      "summary": "",
+      "why_it_matters": "",
+      "uncertainty": "",
+      "background": "",
+      "jargon": [],
+      "views": [],
+      "importance": "worth-knowing"
+    }
+  ],
+  "briefing": {
+    "big_picture": "Today's updates focus on consumer protections and global business shifts, from proposed UK rules against overpriced ticket resales to US warnings about trade risks in China. Meanwhile, local protests over fuel prices and green space clearings are making headlines alongside major tech developments.",
+    "top_pick": 4,
+    "top_pick_why": "Proposed UK legislation could soon protect your wallet by banning secondary ticketing websites from selling live event tickets above face value."
+  }
+}
