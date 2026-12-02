@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T04:57:13.864292+00:00",
+  "mode": "ai",
+  "stories": [
+    {
+      "category": "Politics & World",
+      "title": "Papua New Guinea rejects Bougainville’s bid for independence in ‘defining moment’ for Pacific nation",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/02/png-rejects-bougainville-independence-bid-referendum-vote",
+      "published": "2026-12-02T04:11:43+00:00",
+      "summary": "Over 97% of Bougainville residents voted to secede, yet Papua New Guinea's parliament just blocked their independence bid. Leaders in the region have warned they might unilaterally declare independence by 2027. Meanwhile, community heads are urging calm to prevent frustration from turning into fresh violence.",
+      "why_it_matters": "Bougainville's long pursuit of independence remains stalled, raising fears of renewed conflict in the Pacific.",
+      "uncertainty": "It remains unclear whether Bougainville will unilaterally declare independence without Papua New Guinea's approval.",
+      "background": "Bougainville is home to a culturally distinct population within Papua New Guinea. Tensions over a giant copper and gold mine previously fueled a devastating civil war in the region. A subsequent peace deal paved the way for the referendum on independence.",
+      "jargon": [
+        {
+          "term": "Ratify",
+          "meaning": "To formally approve or accept an official agreement or vote."
+        },
+        {
+          "term": "Secede",
+          "meaning": "To formally withdraw from a country to become an independent state."
+        }
+      ],
+      "views": [
+        "Papua New Guinea's prime minister says economic independence must precede political independence.",
+        "Bougainville's president says the decision was already settled by voters and should be honored."
+      ],
+      "importance": "worth-knowing"
+    },
+    {
+      "category": "Politics & World",
+      "title": "Republican House speaker hails passage of landmark permitting bill; Trump expected to sign it into law – as it happened",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
+      "published": "2026-12-02T03:02:43+00:00",
+      "summary": "Forty-six House Democrats broke ranks to help Republicans pass a major bill speeding up energy project approvals. The controversial measure overhauls federal permitting rules for everything from fossil fuels to clean energy. It passed despite fierce pushback from climate protesters and top Democratic leadership.",
+      "why_it_matters": "New federal rules could dramatically speed up energy construction, despite heavy opposition from environmentalists.",
+      "uncertainty": "It is unconfirmed whether a White House donation request to Nvidia was linked to chip export reviews.",
+      "background": "Federal approval for major energy infrastructure often requires lengthy regulatory reviews. Lawmakers have debated how to speed up approvals without sacrificing environmental protections.",
+      "jargon": [
+        {
+          "term": "Federal permitting",
+          "meaning": "The official government approval process required before starting major infrastructure or energy projects."
+        }
+      ],
+      "views": [
+        "Supporters say the bill fixes a broken permitting system that stifles progress and delays essential energy projects.",
+        "Critics say the measure was written for industry lobbyists and boosts corporate wealth at community expense."
+      ],
+      "importance": "worth-knowing"
+    },
+    {
+      "category": "Tech",
+      "title": "OpenAI frontier model cracks UK’s most sophisticated cyber-test in five hours",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours",
+      "published": "2026-12-01T18:07:21+00:00",
+      "summary": "An advanced OpenAI model solved a complex British cybersecurity challenge in just over five hours. Human experts spent months creating the test, which the software cracked using novel hacking tactics. The rapid breach prompted UK officials to warn that corporate networks face heightened risks.",
+      "why_it_matters": "AI capabilities are advancing faster than traditional cybersecurity defenses can keep up.",
+      "uncertainty": "Officials have not yet announced who carried out last week's attack on the UK welfare department.",
+      "background": "Government safety institutes test artificial intelligence models to discover potential security risks before software releases. As models become more powerful, officials evaluate whether existing digital infrastructure can withstand automated cyberattacks.",
+      "jargon": [
+        {
+          "term": "Frontier model",
+          "meaning": "A cutting-edge, highly capable artificial intelligence system."
+        },
+        {
+          "term": "Legacy systems",
+          "meaning": "Outdated computer software or hardware that remains in active use."
+        }
+      ],
+      "views": [],
+      "importance": "must-know"
+    },
+    {
+      "category": "Money",
+      "title": "Warren Buffett, famed investor and philanthropist, dies aged 96",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/01/warren-buffett-dies",
+      "published": "2026-12-02T00:06:02+00:00",
+      "summary": "Warren Buffett built a $1.1 trillion financial empire after starting with a failing textile mill. The famed investor died peacefully on Tuesday at age 96. He was equally famous for inspiring fellow billionaires to give away their fortunes to charity.",
+      "why_it_matters": "One of history's most influential investors and philanthropists has passed away after shaping modern business.",
+      "uncertainty": "",
+      "background": "Berkshire Hathaway is a massive American holding company that owns diverse businesses and stock investments worldwide. Its leaders built success around long-term investing, which focuses on buying solid companies at reasonable prices.",
+      "jargon": [
+        {
+          "term": "Conglomerate",
+          "meaning": "A major corporation formed by combining several distinct and diverse businesses into one entity."
+        },
+        {
+          "term": "Giving Pledge",
+          "meaning": "A campaign encouraging the world's wealthiest people to donate most of their fortunes to charity."
+        }
+      ],
+      "views": [],
+      "importance": "must-know"
+    },
+    {
+      "category": "Money",
+      "title": "Why Scott Bessent is seen as a 'transformational' Treasury Secretary",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6059522/why-scott-bessent-is-seen-as-a-transformational-treasury-secretary",
+      "published": "2026-12-01T18:10:24+00:00",
+      "summary": "Before managing the U.S. economy for Donald Trump, Treasury Secretary Scott Bessent made his fortune working for George Soros. Bessent led an aggressive campaign to cut off Iran's oil money to force a deal. That strategy drove up gas prices, helping Democrats win both houses of Congress during midterms.",
+      "why_it_matters": "A Treasury secretary's aggressive foreign policy can directly trigger higher domestic prices and election losses.",
+      "uncertainty": "It is unclear when or if U.S. sanctions will actually cause Iran's economy to plunge.",
+      "background": "The Treasury Secretary oversees federal finance agencies and major international trade sanctions while maintaining market stability. Traditionally, officials holding this post avoid active political campaigning during domestic elections.",
+      "jargon": [
+        {
+          "term": "decay curve",
+          "meaning": "A chart showing a slow, gradual decline that suddenly plummets rapidly."
+        },
+        {
+          "term": "revealed preference",
+          "meaning": "An economic theory where a person's choices show what they want, regardless of what they say."
+        }
+      ],
+      "views": [],
+      "importance": "worth-knowing"
+    },
+    {
+      "category": "Thailand & Asia",
+      "title": "China tested a new space-based weapon, Pentagon says",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-02T04:17:13+00:00",
+      "summary": "China reportedly launched a missile to strike a satellite during a late October test. The Pentagon warned that China is actively developing weapons that threaten US security. Both the US and China are now testing weapons in orbit despite calls for peace.",
+      "why_it_matters": "Military competition between the US and China is expanding directly into outer space.",
+      "uncertainty": "The Pentagon has not released official details regarding the specific nature of the test.",
+      "background": "Outer space has become an area of growing strategic rivalry between the United States and China. Both nations have recently conducted tests of orbital military capabilities.",
+      "jargon": [
+        {
+          "term": "kinetic weapon system",
+          "meaning": "A system that destroys a target by physically colliding with it using high speed."
+        },
+        {
+          "term": "low-Earth orbit",
+          "meaning": "An orbit relatively close to Earth's surface where satellites and spacecraft operate."
+        }
+      ],
+      "views": [],
+      "importance": "worth-knowing"
+    }
+  ],
+  "briefing": {
+    "big_picture": "Today's news highlights major shifts in finance and technology, marked by the passing of legendary investor Warren Buffett and rapid AI breakthroughs in cybersecurity. Meanwhile, governments are weighing significant policy moves, including a landmark U.S. energy permitting bill and political developments in the Pacific.",
+    "top_pick": 3,
+    "top_pick_why": "Famed investor and philanthropist Warren Buffett shaped modern business and inspired fellow billionaires to donate their wealth."
+  }
+}
