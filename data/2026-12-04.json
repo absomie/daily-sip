@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T04:28:46.646799+00:00",
+  "mode": "ai",
+  "stories": [
+    {
+      "category": "Politics & World",
+      "title": "Number of billionaires hits record high, banking giant says",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T01:51:56+00:00",
+      "summary": "Over two-thirds of total billionaire wealth is owned by self-made individuals, driven partly by artificial intelligence. Female billionaires also saw their overall fortunes jump by nearly 23% over the last year. Altogether, thousands of billionaires now control an unprecedented peak of nearly $20 trillion.",
+      "why_it_matters": "Tech booms and stock debuts are concentrating unprecedented wealth among a small global elite.",
+      "uncertainty": "",
+      "background": "Billionaire fortunes often fluctuate alongside stock market performance and broader economic shifts. When major companies go public or new technological trends take off, company leaders can see massive surges in personal assets.",
+      "jargon": [
+        {
+          "term": "IPO",
+          "meaning": "When a private company sells its shares to the general public on the stock market for the first time."
+        },
+        {
+          "term": "Net worth",
+          "meaning": "The total value of all financial assets a person owns minus their outstanding debts."
+        }
+      ],
+      "views": [],
+      "importance": "worth-knowing"
+    },
+    {
+      "category": "Politics & World",
+      "title": "Woolworths misled Australian shoppers by promoting illusory discounts, federal court finds",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/04/woolworths-australian-shoppers-prices-dropped-grocery-discounts-federal-court-finding",
+      "published": "2026-12-04T03:04:00+00:00",
+      "summary": "",
+      "why_it_matters": "",
+      "uncertainty": "",
+      "background": "",
+      "jargon": [],
+      "views": [],
+      "importance": "worth-knowing"
+    },
+    {
+      "category": "Tech",
+      "title": "Why people see totally different social media comments",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T00:14:54+00:00",
+      "summary": "You and a friend might see totally different comments under the exact same post. Platforms like Instagram rank replies using algorithms that predict what will keep you reading. That means one user sees glowing support while another sees harsh criticism.",
+      "why_it_matters": "Your comment section is curated for engagement, not an honest snapshot of public opinion.",
+      "uncertainty": "It remains unclear precisely when platforms like Instagram began personalizing their comment sections.",
+      "background": "Social media feeds have long used algorithms to decide which posts appear on your screen. In the past, user comments were typically displayed in simple chronological order as people posted them. Platforms are now increasingly applying those same sorting formulas to conversations underneath posts.",
+      "jargon": [
+        {
+          "term": "social proof",
+          "meaning": "Evidence that others approve of something, which shapes how you perceive its credibility or popularity."
+        },
+        {
+          "term": "chronological",
+          "meaning": "Arranged in the exact order of time that events or messages were originally created."
+        }
+      ],
+      "views": [],
+      "importance": "worth-knowing"
+    },
+    {
+      "category": "Money",
+      "title": "New hires need critical-thinking skills more than AI tricks, companies say",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/02/nx-s1-6058061/jobs-hiring-ai-communication-critical-thinking",
+      "published": "2026-12-02T10:00:00+00:00",
+      "summary": "Employers value basic human skills like clear communication far more than AI expertise when hiring entry-level workers. A recent poll showed 83% of employers prioritize communication, while only 30% view AI proficiency as crucial. Companies report that strong critical thinkers can easily adapt as workplace technology changes.",
+      "why_it_matters": "Classic human skills like critical thinking remain your biggest asset in an AI-driven job market.",
+      "uncertainty": "",
+      "background": "As artificial intelligence tools spread through modern workplaces, job seekers often wonder which skills will keep them competitive. Higher education institutions and employers continuously evaluate how best to prepare new graduates for evolving career demands.",
+      "jargon": [
+        {
+          "term": "civil discourse",
+          "meaning": "Engaging in respectful discussion, listening to opposing viewpoints, and working toward compromise."
+        },
+        {
+          "term": "entry-level",
+          "meaning": "A starting job in a career field that typically requires minimal prior work experience."
+        }
+      ],
+      "views": [],
+      "importance": "must-know"
+    },
+    {
+      "category": "Money",
+      "title": "Bitcoin dips to lowest level in two years after encryption warnings stoke fear",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/03/bitcoin-market-value-drops-lowest-level-two-years-encryption-warnings",
+      "published": "2026-12-03T16:52:27+00:00",
+      "summary": "Tech giants and intelligence agencies urgently warned organizations to upgrade encryption, sparking panic across crypto markets. Bitcoin slumped nearly 14% on Thursday after tech firms called for stronger cryptography. The sudden drop erased $200 billion in global cryptocurrency value over 24 hours.",
+      "why_it_matters": "sudden warnings about artificial intelligence breaking current encryption standards spooked cryptocurrency investors.",
+      "uncertainty": "No one has publicly disclosed what AI labs found or demonstrated a practical attack on bitcoin cryptography.",
+      "background": "Cryptocurrencies rely on complex mathematical codes called cryptography to secure digital wallets and verify authentic transactions. Industry leaders have long anticipated that future quantum computers or advanced artificial intelligence could eventually break these protections.",
+      "jargon": [
+        {
+          "term": "Post-quantum cryptography",
+          "meaning": "Advanced encryption designed to withstand attacks from powerful future quantum computers."
+        },
+        {
+          "term": "Cryptographic signatures",
+          "meaning": "Digital security codes that verify ownership of crypto assets and approve legitimate transactions."
+        }
+      ],
+      "views": [],
+      "importance": "must-know"
+    },
+    {
+      "category": "Thailand & Asia",
+      "title": "Bank of Thailand sets 3 priorities for 2027",
+      "source": "Bangkok Post",
+      "url": "https://www.bangkokpost.com/business/general/3366120/bank-of-thailand-sets-3-priorities-for-2027",
+      "published": "2026-12-03T22:02:00+00:00",
+      "summary": "",
+      "why_it_matters": "",
+      "uncertainty": "",
+      "background": "",
+      "jargon": [],
+      "views": [],
+      "importance": "just-for-fun"
+    }
+  ],
+  "briefing": {
+    "big_picture": "Today's stories highlight how shifts in technology and human skills shape our daily world, from employers favoring strong communication over AI tools to encryption warnings impacting crypto markets. Meanwhile, new reports shed light on global wealth records, discount rulings, and how algorithms personalize what you see on social media.",
+    "top_pick": 3,
+    "top_pick_why": "It offers reassuring clarity for job seekers by showing that basic human traits like critical thinking and clear communication are still what employers value most."
+  }
+}
