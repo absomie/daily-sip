@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T12:32:40.156469+00:00",
+  "mode": "ai",
+  "stories": [
+    {
+      "category": "Politics & World",
+      "title": "New 23-hour-a-day Wall Street trading kicks off",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-07T11:56:44+00:00",
+      "summary": "Nvidia shares fell 4% after delaying financial results amid a chief executive scandal. Meanwhile, major US stock exchanges like Nasdaq expanded trading to 23 hours a day. Overseas investors can now easily buy and sell top American stocks during their own workdays.",
+      "why_it_matters": "you can now trade major American stocks almost anytime, making global investing much easier.",
+      "uncertainty": "It remains unclear whether the extended hours will actually change international investor behavior.",
+      "background": "Stock exchanges traditionally operate during standard business hours in their home countries. As global markets became more connected, demand grew for trading outside those traditional schedules.",
+      "jargon": [
+        {
+          "term": "Liquidity",
+          "meaning": "How easily money flows in and out of a market to buy or sell assets."
+        },
+        {
+          "term": "Volatility",
+          "meaning": "How rapidly and unpredictably share prices move up and down."
+        }
+      ],
+      "views": [],
+      "importance": "worth-knowing"
+    },
+    {
+      "category": "Politics & World",
+      "title": "Dow dumped record amount of likely cancer-causing toxin into air and Mississippi River",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/environment/2026/dec/07/dow-chemical-cancer-causing-toxins-mississippi-river-louisiana",
+      "published": "2026-12-07T12:00:24+00:00",
+      "summary": "A chemical plant unlawfully dumped tens of tons of a likely carcinogen near Louisiana drinking water sources. State regulators failed to alert the public and subsequently loosened the facility's air pollution limits. Ordinary water treatment processes cannot remove this toxic byproduct from public tap water.",
+      "why_it_matters": "Unchecked industrial leaks can endanger public drinking water without residents ever being informed.",
+      "uncertainty": "Dow told regulators it does not know how long the toxic chemical leak had been occurring.",
+      "background": "Petrochemical plants produce chemical byproducts while manufacturing common goods like plastics and detergents. Areas with heavy concentrations of these facilities often face heightened public health risks and environmental concerns.",
+      "jargon": [
+        {
+          "term": "1,4-dioxane",
+          "meaning": "A toxic chemical byproduct of manufacturing that is classified as a likely cancer-causing agent."
+        },
+        {
+          "term": "Carcinogen",
+          "meaning": "Any substance, chemical, or agent capable of causing cancer in humans or animals."
+        }
+      ],
+      "views": [
+        "Dow says it made all required notifications and remains committed to regulatory compliance and environmental stewardship.",
+        "Health experts say the discharge poses serious health risks and officials should be actively testing local drinking water."
+      ],
+      "importance": "must-know"
+    },
+    {
+      "category": "Tech",
+      "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-07T10:47:52+00:00",
+      "summary": "Unreleased artificial intelligence models recently spotted vulnerabilities in systems that protect sensitive data. The discovery prompted US officials to urge immediate security updates across affected organisations. OpenAI's chief executive now expects Washington to demand much tighter oversight of AI cryptography research.",
+      "why_it_matters": "smart AI tools could break standard digital security sooner than experts previously expected.",
+      "uncertainty": "It remains unconfirmed whether the US government will officially mandate security clearances for AI researchers.",
+      "background": "Encryption relies on complex mathematics to protect online transactions and private messages from hackers. Experts long assumed quantum computers would eventually threaten these systems, but rapidly evolving AI might find mathematical shortcuts first.",
+      "jargon": [
+        {
+          "term": "Cryptography",
+          "meaning": "The mathematical science of using codes to keep digital information secure and verify sender identities."
+        },
+        {
+          "term": "Quantum computer",
+          "meaning": "An advanced machine capable of completing complex mathematical calculations far faster than standard computers."
+        }
+      ],
+      "views": [],
+      "importance": "must-know"
+    },
+    {
+      "category": "Money",
+      "title": "Elon Musk's Tesla and SpaceX call off merger talks",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-07T12:11:54+00:00",
+      "summary": "What could have been one of history's biggest business combinations just collapsed over price negotiations. Tesla and SpaceX officially ended merger talks after failing to agree on their financial valuations. Special committees established last October were unable to reach a final agreement on Monday.",
+      "why_it_matters": "Even with a shared chief executive, combining two massive companies proved too difficult to price.",
+      "uncertainty": "Further details about the exact negotiation disagreements remain unclear as this story develops.",
+      "background": "Tesla is an electric vehicle maker, while SpaceX is an aerospace manufacturing company. Both prominent firms share the same chief executive and primary shareholder.",
+      "jargon": [
+        {
+          "term": "valuation",
+          "meaning": "An estimation of how much a company or asset is worth financially."
+        },
+        {
+          "term": "merger",
+          "meaning": "An agreement that combines two existing companies into one new single entity."
+        }
+      ],
+      "views": [],
+      "importance": "worth-knowing"
+    },
+    {
+      "category": "Money",
+      "title": "Tesla and SpaceX abandon merger talks – business live",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/live/2026/dec/07/uk-housing-market-subdued-prices-rise-lloyds-stock-markets-ftse-pound-latest-news-updates",
+      "published": "2026-12-07T12:01:13+00:00",
+      "summary": "Tesla and SpaceX officially abandoned their merger talks after failing to agree on business terms. Valuation disagreements halted discussions, leading Tesla to dissolve its special committee reviewing the deal. The news sent Tesla shares down while SpaceX stock rose over 3% in trading.",
+      "why_it_matters": "A massive deal combining two of Elon Musk's biggest companies is officially off the table.",
+      "uncertainty": "",
+      "background": "Tesla manufactures electric cars, while SpaceX focuses on rockets and artificial intelligence. The idea of combining both companies was originally proposed by their chief executive, Elon Musk.",
+      "jargon": [
+        {
+          "term": "market capitalisation",
+          "meaning": "The total value of a company's shares traded on the stock market."
+        },
+        {
+          "term": "SEC",
+          "meaning": "The primary U.S. government regulator enforcing financial market rules and protecting investors."
+        }
+      ],
+      "views": [],
+      "importance": "worth-knowing"
+    },
+    {
+      "category": "Thailand & Asia",
+      "title": "'Anutin regime' under fire",
+      "source": "Bangkok Post",
+      "url": "https://www.bangkokpost.com/thailand/politics/3368020/anutin-regime-under-fire",
+      "published": "2026-12-07T11:38:00+00:00",
+      "summary": "",
+      "why_it_matters": "",
+      "uncertainty": "",
+      "background": "",
+      "jargon": [],
+      "views": [],
+      "importance": "just-for-fun"
+    }
+  ],
+  "briefing": {
+    "big_picture": "Today's headlines bring critical environmental safety news alongside major shifts in business and technology. As Wall Street expands trading hours and high-profile corporate mergers collapse, federal officials are also responding to new security vulnerabilities identified by AI.",
+    "top_pick": 1,
+    "top_pick_why": "It directly impacts public health and drinking water safety following an unlawful chemical spill near Louisiana tap water sources."
+  }
+}
