@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T14:00:04.934970+00:00",
+  "mode": "ai",
+  "stories": [
+    {
+      "category": "Politics & World",
+      "title": "Alexandria Ocasio-Cortez announces run for Senate in 2028",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-08T13:39:51+00:00",
+      "summary": "Longtime Senate leader Chuck Schumer is retiring, opening up a major seat in New York. Representative Alexandria Ocasio-Cortez quickly jumped at the chance, announcing her 2028 Senate campaign. The prominent progressive plans to officially launch her bid next year following recent Democratic election victories.",
+      "why_it_matters": "A high-profile progressive leader is stepping up to bid for a top US Senate seat.",
+      "uncertainty": "It remains unclear whether progressive Democrats can successfully win over crucial swing voters.",
+      "background": "Members of the US Senate represent entire states, making these positions highly influential in national lawmaking. Alexandria Ocasio-Cortez first gained national attention when she defeated a long-serving politician to enter Congress. She has since emerged as a major leader within the Democratic party's progressive wing.",
+      "jargon": [
+        {
+          "term": "Midterm elections",
+          "meaning": "US elections held halfway through a president's term to determine control of Congress."
+        },
+        {
+          "term": "Congress",
+          "meaning": "The governing body that makes federal laws in the United States, divided into two chambers."
+        }
+      ],
+      "views": [],
+      "importance": "worth-knowing"
+    },
+    {
+      "category": "Politics & World",
+      "title": "Election of AfD as Germany’s first far-right state premier since second world war marks ‘profound turning point’, says Merz – Europe live",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
+      "published": "2026-12-08T13:28:23+00:00",
+      "summary": "A far-right politician has been elected as a German state premier for the first time since 1945. Ulrich Siegmund won the vote in Saxony-Anhalt through secret support from members of rival parties. The outcome triggered parliamentary disruptions and protests, while political leaders urged composure.",
+      "why_it_matters": "A far-right election victory marks a historic shift in post-war German politics.",
+      "uncertainty": "It is unclear which members of opposition parties voted secretly to support the new state premier.",
+      "background": "Germany is divided into federal states, each governed by its own elected state premier. The political party AfD is officially classified as right-wing extremist in some parts of the country.",
+      "jargon": [
+        {
+          "term": "State premier",
+          "meaning": "The elected head of government for a state within a federal country like Germany."
+        },
+        {
+          "term": "AfD",
+          "meaning": "Alternative for Germany, a right-wing political party active in German state and national politics."
+        }
+      ],
+      "views": [
+        "Critics fear the election of an extremist party threatens liberal democratic institutions.",
+        "Proponents of the outcome emphasize that democratic election results must be respected within constitutional rules."
+      ],
+      "importance": "must-know"
+    },
+    {
+      "category": "Tech",
+      "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-08T11:35:44+00:00",
+      "summary": "Cyber-criminals recently exposed personal details from millions of Australian shoppers. Retail giant Woolworths shut down its online store after detecting suspicious activity on its network. Meanwhile, Australia Post suffered a separate attack compromising data for five million people, though financial details remained safe.",
+      "why_it_matters": "Recent cyber-attacks are disrupting major Australian companies and exposing millions of customers' personal information.",
+      "uncertainty": "The full origin and identity of the intruders behind the system breaches remain unconfirmed.",
+      "background": "Woolworths is Australia's largest grocery retailer, operating both physical supermarkets and online shopping services. Modern businesses increasingly rely on digital networks to store customer information, making them targets for digital intrusion.",
+      "jargon": [
+        {
+          "term": "cyber-attack",
+          "meaning": "An unauthorized attempt by hackers to access, disrupt, or damage computer systems or network data."
+        },
+        {
+          "term": "loyalty programme",
+          "meaning": "A rewards system where businesses give perks and discounts to customers who shop with them regularly."
+        }
+      ],
+      "views": [],
+      "importance": "must-know"
+    },
+    {
+      "category": "Money",
+      "title": "'Knock louder!' - Parcel delivery firms may face stricter rules",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-08T13:37:16+00:00",
+      "summary": "About 71% of UK parcel recipients recently faced delivery issues, prompting regulators to consider stricter rules. Drivers often fail to knock loudly or wait long enough for people to answer their doors. Packages left in unsafe spots and delayed arrivals are also causing major customer frustration.",
+      "why_it_matters": "Regulators may force delivery companies to give customers more time and better safeguard packages.",
+      "uncertainty": "It is still unclear whether AI customer service chatbots actually help resolve parcel delivery issues.",
+      "background": "Online shopping has made parcel deliveries an essential part of daily life for millions of people. Regulators set rules for delivery companies to ensure fair treatment and proper handling of customer complaints.",
+      "jargon": [
+        {
+          "term": "Ofcom",
+          "meaning": "The official UK regulator responsible for overseeing postal, phone, and media services."
+        }
+      ],
+      "views": [],
+      "importance": "worth-knowing"
+    },
+    {
+      "category": "Money",
+      "title": "FTSE 100 hits new all-time high; US trade deficit widens – business live",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates",
+      "published": "2026-12-08T13:36:20+00:00",
+      "summary": "Investors are ditching tech stocks for traditional industries, pushing the UK's main stock index to a fresh record peak. Meanwhile, America's trade deficit ballooned to $120.3 billion in October as tech imports surged for artificial intelligence. Additionally, German automaker Audi reportedly plans thousands of job cuts to manage rising costs.",
+      "why_it_matters": "Global markets are shifting as tech spending reshapes trade and traditional industries bounce back.",
+      "uncertainty": "Glencore's involvement in a new US copper smelter remains unconfirmed as discussions are reportedly ongoing.",
+      "background": "Stock indexes track major companies to measure broader economic health. Global markets have recently swung between rapid artificial intelligence spending and traditional industrial sectors facing higher operating costs.",
+      "jargon": [
+        {
+          "term": "Trade deficit",
+          "meaning": "The difference when a country buys more goods and services from abroad than it sells."
+        },
+        {
+          "term": "Blue-chip",
+          "meaning": "Large, established companies considered financially sound and reliable by investors."
+        }
+      ],
+      "views": [],
+      "importance": "worth-knowing"
+    },
+    {
+      "category": "Thailand & Asia",
+      "title": "Government hits back at opposition’s duty-free deal claims",
+      "source": "Bangkok Post",
+      "url": "https://www.bangkokpost.com/thailand/politics/3368665/government-hits-back-at-oppositions-dutyfree-deal-claims",
+      "published": "2026-12-08T12:15:00+00:00",
+      "summary": "",
+      "why_it_matters": "",
+      "uncertainty": "",
+      "background": "",
+      "jargon": [],
+      "views": [],
+      "importance": "just-for-fun"
+    }
+  ],
+  "briefing": {
+    "big_picture": "Today's news highlights major political milestones in Germany and New York alongside shifting global markets. Meanwhile, everyday consumers are facing cyber-security alerts in Australia and potential new delivery regulations in the UK.",
+    "top_pick": 2,
+    "top_pick_why": "With personal data exposed for millions of Australian shoppers, this cyber-attack directly impacts everyday digital security."
+  }
+}
