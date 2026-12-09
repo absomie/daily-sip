@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T15:51:11.900020+00:00",
+  "mode": "ai",
+  "stories": [
+    {
+      "category": "Politics & World",
+      "title": "SCOTUS to weigh third-country deportation policy. And, CEO accused of helping Megaspeed",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/09/g-s1-158286/up-first-newsletter-megaspeed-nvidia-third-country-removals-fed-rates-alexandria-ocasio-cortez",
+      "published": "2026-12-09T12:10:33+00:00",
+      "summary": "The Supreme Court is reviewing a policy allowing the government to deport migrants to third countries. Advocates argue this practice violates federal law and risks exposing people to torture. Meanwhile, the administration insists that judges should not control where migrants are sent.",
+      "why_it_matters": "The Supreme Court will decide how much power judges have over migrant deportation destinations.",
+      "uncertainty": "It remains unclear how the Supreme Court will rule on the administration's policy.",
+      "background": "The government sometimes attempts to deport migrants to nations other than their home countries. These attempts have led to legal fights over migrant safety and the limits of executive power.",
+      "jargon": [
+        {
+          "term": "third countries",
+          "meaning": "Nations that are neither the migrant's home country nor the country where they arrived."
+        }
+      ],
+      "views": [
+        "Critics say deporting migrants to third countries exposes them to abuse and breaks federal law.",
+        "Supporters say judges should not have a role in deciding where the government sends migrants."
+      ],
+      "importance": "worth-knowing"
+    },
+    {
+      "category": "Politics & World",
+      "title": "Hacks on water facilities more widespread than previously thought, new research finds",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6069939/cyberattack-water-facilities-research",
+      "published": "2026-12-09T13:00:00+00:00",
+      "summary": "Recent cyberattacks hit thousands of industrial devices across more than two dozen countries. Hackers deployed simple malware to lock operators out and quietly alter machinery settings. While no water was contaminated, the disruptions forced some communities to use backup supplies.",
+      "why_it_matters": "hackers are easily manipulating basic equipment that controls critical public infrastructure worldwide.",
+      "uncertainty": "Federal authorities have not officially identified who carried out the cyberattacks.",
+      "background": "Industrial control systems manage physical equipment like water pumps and electrical switches. Many of these aging networks connect directly to the open internet without adequate security updates.",
+      "jargon": [
+        {
+          "term": "industrial control systems",
+          "meaning": "Technology that monitors and manages physical machinery like pumps and switches."
+        },
+        {
+          "term": "malware",
+          "meaning": "Malicious software created to disrupt, control, or damage computer systems."
+        }
+      ],
+      "views": [],
+      "importance": "must-know"
+    },
+    {
+      "category": "Tech",
+      "title": "Open-source Chinese AI found to be as good at cyber-attacks as restricted US models",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute",
+      "published": "2026-12-09T14:35:48+00:00",
+      "summary": "An open-source Chinese artificial intelligence model can reportedly hack simulated networks just as effectively as restricted American systems. During testing, the freely downloadable program complied with every hacking request without refusing. Security experts warn that bad actors can now easily remove safeguards from such powerful accessible tools.",
+      "why_it_matters": "Anyone can now download advanced artificial intelligence tools capable of launching sophisticated cyberattacks.",
+      "uncertainty": "It remains unconfirmed whether a UK business targeted in a recent cyberattack was a power plant.",
+      "background": "Artificial intelligence models generally fall into two main categories: closed systems controlled by tech firms and open-weights models. Open-weights software allows users to run and modify the underlying code on their own computers. Once these models are publicly released, developers cannot restrict how people use them or take them back.",
+      "jargon": [
+        {
+          "term": "open-weights model",
+          "meaning": "An artificial intelligence program whose code is publicly shared, allowing anyone to download and modify it."
+        },
+        {
+          "term": "cyber range",
+          "meaning": "A secure, simulated computer network used by researchers to test security systems and cyberattacks safely."
+        }
+      ],
+      "views": [],
+      "importance": "worth-knowing"
+    },
+    {
+      "category": "Money",
+      "title": "Fed expected to raise rates as Trump demands a cut - here's what it means",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-09T15:05:02+00:00",
+      "summary": "Donald Trump is pressuring the Federal Reserve to slash interest rates to help lower borrowing costs. However, economists expect the central bank to raise rates instead to tackle inflation. Former officials stress that economic data guides Fed decisions rather than political interference.",
+      "why_it_matters": "Interest rate changes directly affect your borrowing costs on loans and the returns on your savings.",
+      "uncertainty": "The text notes that an annual estimate for US inflation in October was unavailable.",
+      "background": "The Federal Reserve adjusts interest rates to keep inflation low and maintain a stable job market. Raising rates cools down spending by making borrowing more expensive, while cutting rates encourages spending.",
+      "jargon": [
+        {
+          "term": "Federal funds rate",
+          "meaning": "The interest rate commercial banks charge each other for overnight borrowing."
+        },
+        {
+          "term": "Inflation",
+          "meaning": "The rate at which prices for goods and services rise over time."
+        }
+      ],
+      "views": [],
+      "importance": "must-know"
+    },
+    {
+      "category": "Money",
+      "title": "European Commission reveals rapid-action trade war tools including ‘kill switch’",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/09/european-commission-reveals-rapid-action-trade-war-tools-including-kill-switch",
+      "published": "2026-12-09T14:30:21+00:00",
+      "summary": "The European Union gets 88% of its rare-earth elements from China. To counter aggressive trade practices, Brussels unveiled a plan featuring a market kill switch. The proposed tools would allow officials to rapidly restrict foreign access and imports.",
+      "why_it_matters": "Europe is sharpening its trade rules to quickly protect local industries from foreign threats.",
+      "uncertainty": "It is unclear whether EU member states and the European Parliament will approve the proposed plans.",
+      "background": "European trade policy traditionally relied on open global markets to keep goods flowing. However, supply crunches and subsidized foreign products have recently threatened local industries. Now, officials want stronger tools to protect key supply chains.",
+      "jargon": [
+        {
+          "term": "kill switch",
+          "meaning": "A fast-acting mechanism designed to immediately restrict a foreign country's access to European markets."
+        },
+        {
+          "term": "rare-earth elements",
+          "meaning": "A group of essential minerals used to build high-tech products like batteries and electronics."
+        }
+      ],
+      "views": [],
+      "importance": "worth-knowing"
+    },
+    {
+      "category": "Thailand & Asia",
+      "title": "Vietnam seeks to broaden defence ties, reduce reliance on Russian arms",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/asia/vietnam-defence-expo-russian-arms-6645411",
+      "published": "2026-12-09T09:52:00+00:00",
+      "summary": "Vietnam is buying Indian cruise missiles and South Korean artillery to cut its long-standing reliance on Russian weapons. The war in Ukraine highlighted the risks of depending heavily on a single foreign military supplier. Replacing Russian equipment will take decades and require substantial financial investment.",
+      "why_it_matters": "Vietnam is updating its military strategy and suppliers to protect its borders without joining foreign alliances.",
+      "uncertainty": "Vietnam has not publicly confirmed its reported deal to acquire cruise missiles from India.",
+      "background": "Vietnam has historically relied on Russia for most of its military hardware. Rising tensions in the South China Sea and global conflict risks have pushed the nation to diversify suppliers and grow its domestic arms industry.",
+      "jargon": [
+        {
+          "term": "Grey zone tactics",
+          "meaning": "Pressure tactics meant to coerce an opponent without triggering an actual military war."
+        },
+        {
+          "term": "Four Nos policy",
+          "meaning": "Vietnam's rule against joining military alliances, hosting foreign bases, or taking sides in international disputes."
+        }
+      ],
+      "views": [],
+      "importance": "worth-knowing"
+    }
+  ],
+  "briefing": {
+    "big_picture": "Today's news highlights key economic and security shifts, from potential interest rate hikes to tackle inflation to cyber vulnerabilities in water infrastructure and AI models. Globally, leaders are also re-evaluating trade safeguards, defense suppliers, and deportation policies.",
+    "top_pick": 3,
+    "top_pick_why": "Economists expect the Federal Reserve to raise rates to fight inflation, a move that directly impacts borrowing costs for everyday consumers."
+  }
+}
