@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-10T17:39:19.404834+00:00",
+  "mode": "ai",
+  "stories": [
+    {
+      "category": "Politics & World",
+      "title": "How much crime is there on the New York City subway?",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6y97r848515o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10T16:46:44+00:00",
+      "summary": "Murders on New York City transit have doubled this year despite overall city violent crime dropping. Officials are sending 100 extra police officers and National Guard troops into the subway system. Crime experts stress that violent felony incidents remain rare compared to total passenger trips.",
+      "why_it_matters": "Recent fatal attacks have renewed safety concerns despite historic lows in overall citywide murder rates.",
+      "uncertainty": "Experts say comparing subway crime stats across major international cities is difficult due to system differences.",
+      "background": "New York operates a massive public transportation network carrying over a billion riders annually. Following recent fatal attacks in stations, city and state leaders announced increased law enforcement deployments across platforms.",
+      "jargon": [
+        {
+          "term": "Major crime",
+          "meaning": "Serious illegal acts such as murder, rape, robbery, assault, burglary, and grand theft."
+        }
+      ],
+      "views": [],
+      "importance": "must-know"
+    },
+    {
+      "category": "Politics & World",
+      "title": "Eisenkot pledges to ‘heal the wounds’ in Israel as parliament prepares to vote on his new government – live",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
+      "published": "2026-12-10T17:15:11+00:00",
+      "summary": "Gadi Eisenkot promised a state inquiry into the October 7 security failures as he prepares to take power. Outgoing leader Benjamin Netanyahu heckled his successor, predicting the new government will collapse quickly. Israel's parliament is holding a confidence vote to approve the proposed minority government.",
+      "why_it_matters": "Israel faces a major political shift as Netanyahu prepares to yield power to a new coalition.",
+      "uncertainty": "It is unclear whether Eisenkot will successfully pass the upcoming parliamentary vote of confidence.",
+      "background": "In Israel, political leaders must form governing coalitions that earn support in parliament. When elections strip a ruling coalition of its majority, political rivals attempt to assemble a new government.",
+      "jargon": [
+        {
+          "term": "Knesset",
+          "meaning": "The national parliament of Israel where lawmakers vote on legislation and government leadership."
+        },
+        {
+          "term": "Vote of confidence",
+          "meaning": "A parliamentary vote showing whether lawmakers support a proposed government taking power."
+        }
+      ],
+      "views": [
+        "Eisenkot says his government will unite the country, serve all citizens, and investigate past security failures.",
+        "Netanyahu says the new administration is a dangerous, fraudulent left-wing government that will quickly fail."
+      ],
+      "importance": "must-know"
+    },
+    {
+      "category": "Tech",
+      "title": "Your personal information has been stolen in a cyber-attack. Can you sue?",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/11/your-personal-information-has-been-stolen-in-a-cyber-attack-can-you-sue",
+      "published": "2026-12-10T14:00:31+00:00",
+      "summary": "",
+      "why_it_matters": "",
+      "uncertainty": "",
+      "background": "",
+      "jargon": [],
+      "views": [],
+      "importance": "worth-knowing"
+    },
+    {
+      "category": "Money",
+      "title": "Woman claims £12m lottery prize after ticket thrown in bin",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/cwlymezxx041o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10T15:32:07+00:00",
+      "summary": "",
+      "why_it_matters": "",
+      "uncertainty": "",
+      "background": "",
+      "jargon": [],
+      "views": [],
+      "importance": "just-for-fun"
+    },
+    {
+      "category": "Money",
+      "title": "JP Morgan to build giant glass pyramid by Thames for London HQ",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/10/jp-morgan-giant-glass-pyramid-thames-london-hq",
+      "published": "2026-12-10T15:50:52+00:00",
+      "summary": "A massive 265-metre glass pyramid skyscraper could soon dominate London's financial skyline. JP Morgan is advancing the £3bn project despite anger over rising UK bank taxes. If approved, the building will become the tallest tower in Canary Wharf.",
+      "why_it_matters": "Wall Street's largest bank is recommitting to London office space despite facing higher local taxes.",
+      "uncertainty": "The bank has not reached a point of no return and could still pull back from the project.",
+      "background": "Canary Wharf is a major financial district in east London home to international corporate headquarters. JP Morgan originally acquired the land years ago, but put plans on hold during a past global banking crisis.",
+      "jargon": [
+        {
+          "term": "bank surcharge",
+          "meaning": "An additional tax imposed by a government on the profits of financial institutions."
+        },
+        {
+          "term": "pre-planning documents",
+          "meaning": "Early design proposals shared with local officials before submitting a formal application to build."
+        }
+      ],
+      "views": [],
+      "importance": "worth-knowing"
+    },
+    {
+      "category": "Thailand & Asia",
+      "title": "EU deal paves way for digital euro",
+      "source": "Bangkok Post",
+      "url": "https://www.bangkokpost.com/business/general/3369955/eu-deal-paves-way-for-digital-euro",
+      "published": "2026-12-10T07:45:00+00:00",
+      "summary": "",
+      "why_it_matters": "",
+      "uncertainty": "",
+      "background": "",
+      "jargon": [],
+      "views": [],
+      "importance": "worth-knowing"
+    }
+  ],
+  "briefing": {
+    "big_picture": "Today's updates cover major political transitions in Israel alongside new security measures on New York City's transit system. Meanwhile, world news spans from massive architecture plans in London to a surprising lottery story.",
+    "top_pick": 0,
+    "top_pick_why": "It explains the new safety measures being implemented on New York transit while noting that violent incidents remain rare overall."
+  },
+  "learn": {
+    "term": "Central bank digital currency",
+    "explainer": "A central bank digital currency is an official, electronic form of a country's national money issued directly by its government. Think of it like physical cash stored in a smartphone wallet, except it is guaranteed directly by the state rather than held in a commercial bank account. Unlike cryptocurrencies whose values fluctuate wildly, this digital money maintains the exact same value as traditional paper bills and coins.",
+    "why_in_news": "You will hear this term often as European leaders recently reached a deal paving the way toward a digital euro."
+  }
+}
