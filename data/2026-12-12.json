@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-11T19:03:53.700766+00:00",
+  "mode": "ai",
+  "stories": [
+    {
+      "category": "Politics & World",
+      "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11T17:03:26+00:00",
+      "summary": "The Maldives declared a national disaster after a rare cyclone struck near its capital. Around 4,000 residents were evacuated to emergency shelters as coastal floodwaters rose. The storm previously triggered damaging floods and landslides across neighboring Sri Lanka.",
+      "why_it_matters": "Severe tropical weather can quickly inundate vulnerable low-lying island nations and disrupt daily life.",
+      "uncertainty": "",
+      "background": "The Maldives is an Indian Ocean archipelago composed of low-lying coral islands. Because the country sits barely above sea level, storm surges and tidal flooding present acute dangers.",
+      "jargon": [
+        {
+          "term": "Cyclone",
+          "meaning": "A large, rotating tropical storm system that produces high winds and torrential rainfall."
+        },
+        {
+          "term": "State of national disaster",
+          "meaning": "An emergency declaration that unlocks extra government powers and resources to handle a crisis."
+        }
+      ],
+      "views": [],
+      "importance": "must-know"
+    },
+    {
+      "category": "Politics & World",
+      "title": "Burnham promises ‘tangible benefits’ for struggling families in 10-year plan",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/politics/2026/dec/11/burnham-promises-tangible-benefits-for-struggling-families-10-year-plan",
+      "published": "2026-12-11T18:34:46+00:00",
+      "summary": "Downing Street plans to announce weekly policy fixes to help struggling households right away. According to The Guardian, Prime Minister Andy Burnham will soon release a wider 10-year strategy. The agenda covers everything from artificial intelligence safeguards to exploring subscription funding for the BBC.",
+      "why_it_matters": "UK leaders want to deliver fast relief to voters while managing major long-term national reforms.",
+      "uncertainty": "It remains unclear how much detail the government will ultimately reveal about rebuilding relations with the European Union.",
+      "background": "Governments regularly publish long-term strategies to guide domestic policy and economic direction. High inflation and rising utility bills often complicate these plans, creating intense pressure to deliver immediate help.",
+      "jargon": [
+        {
+          "term": "Net zero",
+          "meaning": "Balancing the greenhouse gases produced with the amount actively removed from the atmosphere."
+        },
+        {
+          "term": "Populism",
+          "meaning": "A political approach claiming to represent ordinary people against an out-of-touch elite."
+        }
+      ],
+      "views": [
+        "Andy Burnham says adopting a pragmatic approach to energy resources helps fund the transition toward renewable power.",
+        "Climate-minded Labour MPs warn that prioritizing traditional energy production risks weakening the government's environmental commitments."
+      ],
+      "importance": "worth-knowing"
+    },
+    {
+      "category": "Tech",
+      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11T17:19:25+00:00",
+      "summary": "A researcher reportedly breached border databases in six countries, exposing passports of celebrities and world leaders. Flaws in Nigeria's system alone revealed data belonging to figures like Prince Harry and Boris Johnson. The specialist used basic manual techniques to access the files, though affected nations say fixes are underway.",
+      "why_it_matters": "Weak border systems can leave anyone's private travel documents vulnerable to snooping hackers.",
+      "uncertainty": "BBC News has not independently verified the researcher's leaked documents.",
+      "background": "When travelers cross international borders, immigration authorities collect sensitive personal details and visa applications. Governments store these records in central digital databases that require rigorous safeguards to prevent unauthorized access.",
+      "jargon": [
+        {
+          "term": "Penetration testing",
+          "meaning": "Authorized simulated cyberattacks used to uncover security weaknesses before criminals can exploit them."
+        },
+        {
+          "term": "Redacted",
+          "meaning": "Blacked out or obscured to hide sensitive personal information from public view."
+        }
+      ],
+      "views": [],
+      "importance": "worth-knowing"
+    },
+    {
+      "category": "Money",
+      "title": "Healey orders petrol retailers making extra profits due to Iran war to drop prices",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/11/john-healey-orders-petrol-retailers-making-extra-profits-due-to-iran-war-to-drop-prices",
+      "published": "2026-12-11T18:00:11+00:00",
+      "summary": "Petrol retailers saw their profit margins rise even as drivers faced steep bills during the Iran war. Chancellor John Healey ordered vendors to lower prices after an official report exposed delayed savings. He warned that ministers are watching them like a hawk to ensure costs fall.",
+      "why_it_matters": "Drivers could soon pay less at the pump if retailers finally pass on wholesale price drops.",
+      "uncertainty": "It remains unclear whether diplomatic talks can successfully reach a deal to end the conflict.",
+      "background": "Military conflict in the Middle East has restricted shipping in vital waterways, pushing up international fuel expenses. In Britain, competition watchdogs monitor fuel stations to check whether falling costs are passed on to motorists.",
+      "jargon": [
+        {
+          "term": "profit margins",
+          "meaning": "The share of sales money a business keeps after paying its own costs."
+        },
+        {
+          "term": "wholesale prices",
+          "meaning": "The prices companies pay to buy goods in bulk before selling to consumers."
+        }
+      ],
+      "views": [],
+      "importance": "must-know"
+    },
+    {
+      "category": "Money",
+      "title": "Will this law lower your electricity bill?",
+      "source": "NPR",
+      "url": "https://www.npr.org/sections/planet-money/2026/12/11/nx-s1-6072179/will-this-law-lower-your-electricity-bill",
+      "published": "2026-12-11T12:00:00+00:00",
+      "summary": "",
+      "why_it_matters": "",
+      "uncertainty": "",
+      "background": "",
+      "jargon": [],
+      "views": [],
+      "importance": "worth-knowing"
+    },
+    {
+      "category": "Thailand & Asia",
+      "title": "Your weekly horoscope for Dec 11–17",
+      "source": "Bangkok Post",
+      "url": "https://www.bangkokpost.com/life/social-and-lifestyle/3370685/your-weekly-horoscope-for-dec-1117",
+      "published": "2026-12-11T10:05:00+00:00",
+      "summary": "",
+      "why_it_matters": "",
+      "uncertainty": "",
+      "background": "",
+      "jargon": [],
+      "views": [],
+      "importance": "just-for-fun"
+    }
+  ],
+  "briefing": {
+    "big_picture": "Today brings a focus on household expenses alongside international updates, from orders for petrol retailers to lower pump prices to planned weekly policy fixes for struggling families. Meanwhile, communities in the Maldives are sheltering from a rare cyclone, and officials are working to patch data breaches in border databases.",
+    "top_pick": 3,
+    "top_pick_why": "It directly affects your wallet with the government ordering petrol retailers to lower pump prices for drivers."
+  },
+  "learn": {
+    "term": "Price gouging",
+    "explainer": "Price gouging happens when sellers sharply raise the prices of essential goods during an emergency, taking unfair advantage of people who have nowhere else to turn. Think of it like someone charging twenty dollars for a bottle of water only after the city's pipes freeze. Regulators often step in to curb these sudden markups when crises like severe weather or international conflicts disrupt vital supplies.",
+    "why_in_news": "This concept is in the news as officials pressure petrol retailers to lower fuel prices rather than profiting excessively from geopolitical conflict."
+  }
+}
