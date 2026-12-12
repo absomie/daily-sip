@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-12T17:33:37.073550+00:00",
+  "mode": "ai",
+  "stories": [
+    {
+      "category": "Politics & World",
+      "title": "Belgium's prime minister resigns after failed budget negotiations",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-12T17:15:24+00:00",
+      "summary": "A single coalition partner just brought down Belgium's government over a 10-billion-euro austerity plan. Prime Minister Bart De Wever resigned after months of talks failed to produce an agreement. He will remain in charge in a caretaker capacity while politicians seek a path forward.",
+      "why_it_matters": "Belgium faces political paralysis and potential fresh elections without an approved national budget.",
+      "uncertainty": "It is not yet clear whether political leaders will assemble a new coalition or call fresh elections.",
+      "background": "Belgium relies on coalitions combining multiple political parties, which often makes reaching policy compromises very difficult. The country has a history of lengthy stalemates, once going hundreds of days without an elected government.",
+      "jargon": [
+        {
+          "term": "caretaker government",
+          "meaning": "A temporary administration that handles basic daily affairs until a new government is officially formed."
+        },
+        {
+          "term": "austerity",
+          "meaning": "Government policies that sharply reduce public spending to cut debt and balance the budget."
+        }
+      ],
+      "views": [
+        "Coalition allies argue that politicians must rise above party lines to find a compromise solution.",
+        "Opposition leaders describe the failed talks as a disgraceful waste of resources and demand a change in direction."
+      ]
+    },
+    {
+      "category": "Politics & World",
+      "title": "Eleven dead and 1,770 injured after huge blasts at Serbian explosives factory – live",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
+      "published": "2026-12-12T17:15:15+00:00",
+      "summary": "Successive detonations at a Serbian munitions factory triggered ground tremors akin to minor earthquakes. The overnight explosions in Barič killed 11 people and injured over 1,770 others. Officials evacuated the town after the disaster damaged nearly every home in the area.",
+      "why_it_matters": "A catastrophic industrial explosion has devastated a Serbian town and severely strained local emergency services.",
+      "uncertainty": "Investigators have not yet determined the cause of the explosion, though officials are considering potential sabotage.",
+      "background": "Prva Iskra is part of Serbia's state-supervised defense network, which manufactures explosives and military equipment. Industrial sites handling hazardous munitions require rigorous safeguards because accidental detonations can rapidly trigger catastrophic secondary blasts.",
+      "jargon": [
+        {
+          "term": "Triage",
+          "meaning": "The process of quickly sorting patients so the most critically injured receive medical treatment first."
+        }
+      ],
+      "views": []
+    },
+    {
+      "category": "Tech",
+      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-12T11:14:55+00:00",
+      "summary": "Hackers reached the personal travel records of hundreds of thousands of passengers through an outside payment provider. Ryanair confirmed personal details for 500,000 travellers were compromised, though payment data was spared. A smaller carrier, Jet2, revealed 23 customers had payment details accessed.",
+      "why_it_matters": "Even if a company protects your information, its outside partners can still be compromised.",
+      "uncertainty": "Premier Inn is still investigating the unauthorized access into its customer booking systems.",
+      "background": "Many major companies hire specialized third-party firms to process their digital transactions and manage data. When a single supplier suffers a cyber-attack, the ripple effects can expose customer records across multiple unrelated businesses.",
+      "jargon": [
+        {
+          "term": "Third-party payment service",
+          "meaning": "An outside company hired by businesses to handle checkout and financial transactions."
+        },
+        {
+          "term": "Data breach",
+          "meaning": "A security incident where unauthorised outsiders gain access to private digital records."
+        }
+      ],
+      "views": []
+    },
+    {
+      "category": "Money",
+      "title": "Manchester City may have avoided paying up to £58m tax, analysis suggests",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/12/manchester-city-may-have-avoided-paying-up-to-58m-tax-analysis-suggests",
+      "published": "2026-12-12T16:17:01+00:00",
+      "summary": "Manchester City allegedly paid stars millions for image rights worth almost nothing to bypass British taxes. A tax thinktank says these disguised wages helped the club avoid roughly £58m in payments. The Premier League team is also facing a wider probe into sham financial contracts.",
+      "why_it_matters": "Top soccer clubs could face massive back-tax bills if their clever payment loopholes get dismantled.",
+      "uncertainty": "Manchester City declined to comment on the thinktank analysis and plans to appeal the broader misconduct ruling.",
+      "background": "Premier League rules limit how much teams can spend to keep the competition fair across all clubs. Manchester City has faced intense regulatory scrutiny over how it funds player wages and handles corporate sponsorships.",
+      "jargon": [
+        {
+          "term": "image rights",
+          "meaning": "Fees paid to an athlete for the commercial use of their likeness, personal brand, and photos."
+        },
+        {
+          "term": "sham contract",
+          "meaning": "A fake or misleading legal deal set up to disguise the true nature of a transaction."
+        }
+      ],
+      "views": []
+    },
+    {
+      "category": "Money",
+      "title": "Will this law lower your electricity bill?",
+      "source": "NPR",
+      "url": "https://www.npr.org/sections/planet-money/2026/12/11/nx-s1-6072179/will-this-law-lower-your-electricity-bill",
+      "published": "2026-12-11T12:00:00+00:00",
+      "summary": "Building major interstate power lines normally takes a full decade to complete. A newly signed federal law aims to fast-track these sluggish energy projects. Researchers estimate this could trim household electricity bills by up to 80 dollars a year by 2040.",
+      "why_it_matters": "Faster energy grid construction could eventually shave a modest amount off your annual utility bills.",
+      "uncertainty": "It is unclear whether the legislation will successfully get new energy projects online much faster.",
+      "background": "New data centers are rapidly multiplying, which requires massive amounts of electrical power. Moving that energy to where people need it depends on updating an already congested power grid.",
+      "jargon": [
+        {
+          "term": "transmission line",
+          "meaning": "A system of high-voltage cables carrying electricity across long distances."
+        },
+        {
+          "term": "the grid",
+          "meaning": "The network that delivers electricity from power generators straight to consumers."
+        }
+      ],
+      "views": []
+    },
+    {
+      "category": "Thailand & Asia",
+      "title": "Massive blast in Serbia injures 1,300",
+      "source": "Bangkok Post",
+      "url": "https://www.bangkokpost.com/world/3371230/massive-blast-in-serbia-injures-1300",
+      "published": "2026-12-12T13:30:00+00:00",
+      "summary": "",
+      "why_it_matters": "",
+      "uncertainty": "",
+      "background": "",
+      "jargon": [],
+      "views": []
+    }
+  ]
+}
