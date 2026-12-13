@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "generated_at": "2026-12-12T17:33:37.073550+00:00",
+  "generated_at": "2026-12-13T16:52:30.497879+00:00",
   "mode": "ai",
   "stories": [
     {
@@ -114,15 +114,20 @@
     },
     {
       "category": "Thailand & Asia",
-      "title": "Massive blast in Serbia injures 1,300",
-      "source": "Bangkok Post",
-      "url": "https://www.bangkokpost.com/world/3371230/massive-blast-in-serbia-injures-1300",
-      "published": "2026-12-12T13:30:00+00:00",
-      "summary": "",
-      "why_it_matters": "",
-      "uncertainty": "",
-      "background": "",
-      "jargon": [],
+      "title": "Trump plans Vietnam trade agreement at G20 as India talks make progress",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/asia/trump-plans-vietnam-trade-agreement-g20-india-talks-make-progress-6712621",
+      "published": "2026-12-13T01:57:29+00:00",
+      "summary": "The White House plans to seal a trade pact with Vietnam at the upcoming G20 summit. American negotiators are also close to finalizing a separate trade agreement with India. Meanwhile, officials noted that no breakthroughs are expected regarding United States relations with China.",
+      "why_it_matters": "The US is expanding Asian economic partnerships while trade progress with China remains stalled.",
+      "uncertainty": "The exact terms and timing for a final deal with India remain unconfirmed.",
+      "background": "The G20 brings together leaders from major world economies to coordinate on economic policy and global trade. Leaders often use these international gatherings to hold side meetings and negotiate one-on-one trade pacts.",
+      "jargon": [
+        {
+          "term": "G20 summit",
+          "meaning": "An annual meeting where leaders from twenty major world economies gather to discuss global economic policy."
+        }
+      ],
       "views": []
     }
   ]
