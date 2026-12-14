@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-14T18:38:58.259858+00:00",
+  "mode": "ai",
+  "stories": [
+    {
+      "category": "Politics & World",
+      "title": "In the absence of answers, rumours swirl over deadly Serbian explosion",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm702ly4n49eo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-14T17:55:28+00:00",
+      "summary": "A Serbian explosives factory that indirectly supplied munitions to Ukraine was devastated by a massive blast. Officials are now investigating whether the disaster was an accident or state-sponsored sabotage. The deadly explosion struck just as the country undergoes a delicate political transition.",
+      "why_it_matters": "A major ammunition supplier faced potential sabotage during an already unstable political transition.",
+      "uncertainty": "Investigators have not yet determined whether the explosion was caused by human error, an accident, or sabotage.",
+      "background": "Serbia has historically balanced close ties to Russia with efforts to join the European Union. Voters recently ousted the longtime Russia-friendly administration in a dramatic parliamentary election. An interim leader is now managing the crisis while former officials remain as caretakers.",
+      "jargon": [
+        {
+          "term": "sabotage",
+          "meaning": "The deliberate destruction or disruption of facilities or equipment, often for military or political goals."
+        },
+        {
+          "term": "power vacuum",
+          "meaning": "A condition where no established central authority or clear leader is fully in control."
+        }
+      ],
+      "views": [
+        "European governments say Russia has carried out attacks on European defence and critical infrastructure.",
+        "The Kremlin denies accusations that it is behind any sabotage attacks in Europe."
+      ]
+    },
+    {
+      "category": "Politics & World",
+      "title": "Ohio announces state’s first measles death since 1982 amid US outbreak",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/14/ohio-announces-first-measles-death-since-1982-outbreak",
+      "published": "2026-12-14T17:47:55+00:00",
+      "summary": "An unvaccinated teenager in Ohio has tragically died from measles after contracting the virus. It marks the state's first measles fatality in over four decades amid widespread national outbreaks. Health officials urge community vaccination to protect vulnerable children from the severe, preventable disease.",
+      "why_it_matters": "A preventable, once-contained disease is turning deadly again as vaccination rates falter.",
+      "uncertainty": "",
+      "background": "Measles is an extremely contagious respiratory virus that can lead to severe complications like pneumonia and brain swelling. A community needs very high vaccination rates to prevent the disease from spreading to vulnerable people.",
+      "jargon": [
+        {
+          "term": "eliminated status",
+          "meaning": "Official recognition that a disease is no longer continuously spreading within a country."
+        }
+      ],
+      "views": []
+    },
+    {
+      "category": "Tech",
+      "title": "UK must build more data centres to support AI, says ex-PM Blair",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-14T15:57:56+00:00",
+      "summary": "Former Prime Minister Tony Blair compares running artificial intelligence without data centres to powering the Industrial Revolution without coal. His think tank urges Britain to rapidly build these computer hubs to boost national productivity. However, critics push back hard over soaring electricity demands and Blair's tech-funded ties.",
+      "why_it_matters": "Powering future tech requires massive physical infrastructure that strains energy supplies and local environments.",
+      "uncertainty": "It remains unclear how the government will balance rapid tech growth with public environmental concerns.",
+      "background": "Artificial intelligence tools require massive computational muscle to process data and train models. That heavy lifting happens inside specialized warehouses packed with servers running around the clock. Because these sites consume huge amounts of power and cooling water, new construction plans frequently face community pushback.",
+      "jargon": [
+        {
+          "term": "data centre",
+          "meaning": "A facility packed with networked computers and servers that store, process, and distribute digital information."
+        },
+        {
+          "term": "hyperscale",
+          "meaning": "Massive data facilities built to handle enormous amounts of computing power and data traffic."
+        }
+      ],
+      "views": []
+    },
+    {
+      "category": "Money",
+      "title": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-14T17:52:09+00:00",
+      "summary": "",
+      "why_it_matters": "",
+      "uncertainty": "",
+      "background": "",
+      "jargon": [],
+      "views": []
+    },
+    {
+      "category": "Money",
+      "title": "Is it last orders for getting a round in at the pub? | Letters",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/14/is-it-last-orders-for-getting-a-round-in-at-the-pub",
+      "published": "2026-12-14T17:49:31+00:00",
+      "summary": "Nearly half of British pub-goers now prefer buying their own drinks rather than sharing rounds. Guardian readers chimed in with tales of friends dodging their turn to buy. Others noted that real ale club members regularly pay separately to respect individual drinking limits.",
+      "why_it_matters": "Traditional British drinking etiquette is shifting as more people choose to pay their own way.",
+      "uncertainty": "",
+      "background": "In British pub tradition, buying a round means one person purchases drinks for everyone, taking turns throughout the visit. It has long been considered a standard ritual of group socializing.",
+      "jargon": [
+        {
+          "term": "buying a round",
+          "meaning": "An informal tradition where group members take turns purchasing drinks for everyone."
+        },
+        {
+          "term": "Campaign for Real Ale",
+          "meaning": "A British consumer organization promoting traditional pub culture and naturally brewed beer."
+        }
+      ],
+      "views": []
+    },
+    {
+      "category": "Thailand & Asia",
+      "title": "Bangkok ranks 40th among 48 global charming cities",
+      "source": "Bangkok Post",
+      "url": "https://www.bangkokpost.com/business/general/3372279/bangkok-ranks-40th-among-48-global-charming-cities",
+      "published": "2026-12-14T11:16:00+00:00",
+      "summary": "",
+      "why_it_matters": "",
+      "uncertainty": "",
+      "background": "",
+      "jargon": [],
+      "views": []
+    }
+  ]
+}
