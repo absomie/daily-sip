@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-15T22:30:01.289016+00:00",
+  "mode": "ai",
+  "stories": [
+    {
+      "category": "Politics & World",
+      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-15T21:32:38+00:00",
+      "summary": "Russia and Ukraine launched their largest captive trade yet, beginning with 500 people from each side. Some released fighters had been detained in harsh conditions since the full-scale invasion started. Diplomats hope this massive transfer and planned holiday truces will gradually build trust toward peace.",
+      "why_it_matters": "It marks a rare moment of cooperation that could open pathways toward ending the war.",
+      "uncertainty": "It remains unclear whether the scheduled holiday truces and further prisoner releases will bring broader peace.",
+      "background": "Prisoner exchanges have served as practically the only area of ongoing cooperation between Moscow and Kyiv throughout the war. Both nations recently met alongside American representatives to negotiate this latest exchange and coordinate temporary holiday ceasefires.",
+      "jargon": [
+        {
+          "term": "trilateral talks",
+          "meaning": "Discussions or negotiations conducted between three different parties or nations."
+        },
+        {
+          "term": "ombudsman",
+          "meaning": "An official tasked with investigating complaints and safeguarding individual rights."
+        }
+      ],
+      "views": [
+        "Officials hope the prisoner swaps and ceasefires will build the trust needed to end the war.",
+        "Many Ukrainians find it difficult to envision peace while facing missile attacks and power cuts."
+      ],
+      "importance": "worth-knowing"
+    },
+    {
+      "category": "Politics & World",
+      "title": "Trump tells world leaders US rejects AI ‘over-regulation’ as second day of G20 focuses on energy and AI – live",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
+      "published": "2026-12-15T22:06:50+00:00",
+      "summary": "Donald Trump announced he may consider mutual artificial intelligence rules with China, or perhaps no rules whatsoever. Speaking at the G20 summit, he claimed leaders pledged $625 billion in total investments to America. Trump also asserted that both Russia and Ukraine share responsibility for resolving their ongoing conflict.",
+      "why_it_matters": "Global powers are deciding whether to regulate powerful new technologies and how to handle major conflicts.",
+      "uncertainty": "It remains unconfirmed whether American and Chinese leaders will agree on any safety limits for artificial intelligence.",
+      "background": "The Group of 20 brings together leaders from major global economies to address shared international challenges. Rapid developments in artificial intelligence and the war in Ukraine have become central issues in recent diplomatic meetings.",
+      "jargon": [
+        {
+          "term": "guardrails",
+          "meaning": "Safety limits and rules designed to prevent powerful technology from causing harm."
+        },
+        {
+          "term": "superintelligence",
+          "meaning": "Hypothetical artificial intelligence systems that far exceed the cognitive abilities of any human."
+        }
+      ],
+      "views": [
+        "President Trump argued that Ukraine shares responsibility with Russia, stating it takes two people to end the conflict.",
+        "President Zelenskyy stated that ongoing Russian attacks demonstrate that Moscow is actively preventing peace from coming closer."
+      ],
+      "importance": "worth-knowing"
+    },
+    {
+      "category": "Tech",
+      "title": "Tesla's self-driving system approved for whole of EU",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-15T14:06:38+00:00",
+      "summary": "Drivers across the European Union will soon be allowed to let their Teslas steer hands-free. EU governments approved the subscription software, expanding it beyond twelve countries despite safety objections. Belgian tests previously showed cars using the system regularly broke speed limits.",
+      "why_it_matters": "Millions of Europeans will soon share daily roads with partially automated, hands-free cars.",
+      "uncertainty": "It remains unannounced when Tesla will launch this technology in the UK.",
+      "background": "Tesla vehicles use specialized software to automate driving tasks like lane-keeping and braking. European authorities have historically enforced stricter road rules than the US, delaying hands-free capabilities across the region.",
+      "jargon": [
+        {
+          "term": "assisted driving",
+          "meaning": "Technology that controls a vehicle's steering, speed, and braking while a human driver monitors the road."
+        }
+      ],
+      "views": [],
+      "importance": "must-know"
+    },
+    {
+      "category": "Money",
+      "title": "BP predicts fossil fuel demand will not start to fall until 2035 as it refocuses on production",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/15/bp-refocus-fossil-fuel-production-predicts-demand-will-rise",
+      "published": "2026-12-15T19:02:17+00:00",
+      "summary": "BP now predicts the world's thirst for fossil fuels will not peak until 2035. The firm blames rising energy needs from datacentres and plastics for delaying the turnaround. Under a new chief executive, it is backing away from green goals to boost profits.",
+      "why_it_matters": "Big oil is prioritizing immediate profits over climate pledges as global energy demands rise.",
+      "uncertainty": "It remains unclear whether BP will ultimately meet its 2050 net-zero emissions target.",
+      "background": "In recent years, major energy companies faced heavy pressure to shift into cleaner renewables to curb climate change. However, lower financial returns and surging electricity demands have prompted several firms to refocus on fossil fuels.",
+      "jargon": [
+        {
+          "term": "share buybacks",
+          "meaning": "When a company purchases its own stock to return money to investors."
+        },
+        {
+          "term": "energy transition",
+          "meaning": "The global shift from fossil fuels toward cleaner, renewable power sources."
+        }
+      ],
+      "views": [],
+      "importance": "worth-knowing"
+    },
+    {
+      "category": "Money",
+      "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-15T16:46:39+00:00",
+      "summary": "Millions of car owners face lengthy compensation delays after regulators scrapped a streamlined refund system. Watchdogs must now negotiate terms directly with individual lenders over an estimated 19 million complaints. Officials warn that a significant chunk of the money will not reach drivers until 2027.",
+      "why_it_matters": "Your car finance refund will take much longer and might vary widely by lender.",
+      "uncertainty": "It remains unclear how much money individuals will receive or when specific lenders will pay.",
+      "background": "Many buyers were charged higher interest rates on car loans so dealerships could earn bigger commissions from lenders. Regulators later banned these secret commission arrangements after determining they led to unfair deals. Officials are now attempting to coordinate billions of pounds in compensation across the lending industry.",
+      "jargon": [
+        {
+          "term": "Discretionary commission arrangements",
+          "meaning": "Deals allowing car sellers to hike customer interest rates to boost their own sales commission."
+        },
+        {
+          "term": "Financial Ombudsman Service",
+          "meaning": "An official UK body that independently resolves disputes between consumers and financial companies."
+        }
+      ],
+      "views": [],
+      "importance": "must-know"
+    },
+    {
+      "category": "Thailand & Asia",
+      "title": "US signs trade deals with Vietnam and India at G20",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-15T04:05:57+00:00",
+      "summary": "Alongside fresh trade talks, Vietnam approved a lavish Trump Tower project in its capital city. Both Vietnam and India agreed to purchase American Boeing jets and lower duties on US exports. The interim agreements aim to reshape international trade and support American manufacturing.",
+      "why_it_matters": "These pacts could lower barriers for American businesses while reshaping crucial Asian economic alliances.",
+      "uncertainty": "The specific tariff rate Washington intends to apply to Vietnamese goods remains unspecified.",
+      "background": "Countries frequently levy taxes on imports to protect their domestic industries from foreign competition. Washington had previously threatened both nations with elevated duties before engaging in extended trade talks. These interim deals seek to de-escalate trade tensions between the partner nations.",
+      "jargon": [
+        {
+          "term": "tariff",
+          "meaning": "A tax placed by a government on imported goods."
+        },
+        {
+          "term": "trade deficit",
+          "meaning": "When a country buys more foreign products than it sells overseas."
+        }
+      ],
+      "views": [],
+      "importance": "worth-knowing"
+    }
+  ],
+  "briefing": {
+    "big_picture": "Today's updates bring major changes for drivers, from hands-free Tesla travel approved across the EU to lengthy refund delays for millions of car owners. At the same time, international agreements are reshaping global trade alongside a historic prisoner exchange between Russia and Ukraine.",
+    "top_pick": 4,
+    "top_pick_why": "If you are one of the millions expecting a car finance refund, regulators have scrapped the streamlined system and warned payouts could be delayed until 2027."
+  }
+}
