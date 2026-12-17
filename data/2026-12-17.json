@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T09:16:24.947463+00:00",
+  "mode": "ai",
+  "stories": [
+    {
+      "category": "Politics & World",
+      "title": "Zelenskyy visits Brussels to discuss continued financial support for Ukraine – Europe live",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
+      "published": "2026-12-17T08:45:39+00:00",
+      "summary": "Ukraine's president is turning to Europe for aid as his relationship with US President Donald Trump falters. Donald Trump publicly blamed the Ukrainian leader for slow progress in peace negotiations. Meanwhile, EU leaders remain stalled over a proposed €45bn financial loan.",
+      "why_it_matters": "Ukraine is leaning heavily on European support while crucial aid remains stalled and US backing weakens.",
+      "uncertainty": "It is still unclear whether EU leaders will resolve budget disputes to approve Ukraine's funding package in January.",
+      "background": "Ukraine has long sought closer economic ties and full membership with the European Union. To sustain its government operations and economy, the country relies heavily on financial aid from international partners.",
+      "jargon": [
+        {
+          "term": "memorandum of understanding",
+          "meaning": "A non-binding agreement outlining shared goals between parties before a formal contract is completed."
+        },
+        {
+          "term": "negotiating clusters",
+          "meaning": "Grouped policy topics that a candidate nation must work through to join the European Union."
+        }
+      ],
+      "views": [
+        "Donald Trump suggested that Ukraine's president is responsible for the lack of progress in peace talks.",
+        "Volodymyr Zelenskyy dismissed claims that he is blocking peace efforts as complete nonsense."
+      ],
+      "importance": "worth-knowing"
+    },
+    {
+      "category": "Politics & World",
+      "title": "Trump vetoes Epstein files bill minutes before deadline",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T08:39:29+00:00",
+      "summary": "Just minutes before a deadline, President Donald Trump vetoed a bipartisan bill targeting Jeffrey Epstein files. He claimed the measure unconstitutionally punishes helpful witnesses and fails to protect victims' personal details. However, lawmakers expect to swiftly override the veto with a two-thirds majority vote.",
+      "why_it_matters": "Congress plans to override the veto and force the justice department to release withheld files.",
+      "uncertainty": "It is unconfirmed precisely how quickly the Senate will hold its vote to override the veto.",
+      "background": "Jeffrey Epstein was a convicted sex offender whose high-profile social network included prominent global figures. A previous transparency law led to millions of public documents, but survivors claimed key information was still withheld.",
+      "jargon": [
+        {
+          "term": "Veto",
+          "meaning": "A president's official rejection of a bill passed by the legislature to stop it."
+        },
+        {
+          "term": "Override",
+          "meaning": "When Congress votes by a two-thirds majority to enact a bill over a presidential veto."
+        }
+      ],
+      "views": [
+        "Supporters say the veto protects helpful witnesses and prevents the release of private victim information.",
+        "Critics say the veto enables a White House cover-up and shields powerful accomplices from accountability."
+      ],
+      "importance": "worth-knowing"
+    },
+    {
+      "category": "Tech",
+      "title": "Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools",
+      "published": "2026-12-16T19:09:31+00:00",
+      "summary": "Google agreed to pay $1bn after regulators accused it of forcing artificial intelligence onto kids. The company turned on AI features for millions of students without getting parental consent. Now, schools and parents can choose a version of Search without any AI.",
+      "why_it_matters": "Tech giants face massive penalties if they push AI tools onto children without parental permission.",
+      "uncertainty": "",
+      "background": "Federal law strictly protects children's online privacy by requiring parental consent before companies gather their data. As tech companies rush to integrate artificial intelligence into standard web tools, regulators are monitoring how these features affect younger users.",
+      "jargon": [
+        {
+          "term": "COPPA",
+          "meaning": "A U.S. law protecting children's online privacy by requiring parental consent for data collection."
+        },
+        {
+          "term": "Generative AI",
+          "meaning": "Artificial intelligence that creates new content, such as written summaries or chat responses."
+        }
+      ],
+      "views": [],
+      "importance": "must-know"
+    },
+    {
+      "category": "Money",
+      "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T06:22:05+00:00",
+      "summary": "India is slashing tariffs on European wines, cars, and food after signing a historic trade deal. The long-negotiated agreement links two massive economies to boost commerce and secure supply chains. However, Indian exporters must still meet strict European rules to reap the full benefits.",
+      "why_it_matters": "India and the EU are locking arms to lower trade barriers and safeguard supply chains.",
+      "uncertainty": "The trade agreement still requires formal approval from the European Parliament.",
+      "background": "India historically took a cautious stance on free trade agreements to protect domestic industries. Shifting global relations and supply chain risks have recently encouraged the country to pursue closer ties with Western economies.",
+      "jargon": [
+        {
+          "term": "Tariff",
+          "meaning": "A tax placed on imported goods to make foreign products more expensive."
+        },
+        {
+          "term": "Import quota",
+          "meaning": "A physical limit on the quantity of a specific product allowed into a country."
+        }
+      ],
+      "views": [],
+      "importance": "must-know"
+    },
+    {
+      "category": "Money",
+      "title": "UK interest rates could rise today; failing English water companies to be taken under mutual ownership – business live",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-european-central-bank-water-industry-latest-news-updates",
+      "published": "2026-12-17T08:45:56+00:00",
+      "summary": "Property investor Salim Patel has agreed to buy discount retailer Poundland, saving thousands of jobs after it fell into administration. Meanwhile, the Bank of England faces a tight decision today on whether to raise borrowing costs. Shares in booking site Trainline plunged after proposed caps on train ticket prices were announced.",
+      "why_it_matters": "Central bank decisions and major retail shifts directly affect everyday living costs and local employment.",
+      "uncertainty": "It is unclear whether the Bank of England will raise interest rates or hold them steady today.",
+      "background": "Central banks alter interest rates to manage inflation, which directly impacts mortgage and borrowing costs for households. When struggling businesses enter administration, external managers are brought in to keep operations running while looking for buyers.",
+      "jargon": [
+        {
+          "term": "Administration",
+          "meaning": "A legal process where an insolvent company is managed by specialists to rescue the business or sell assets."
+        },
+        {
+          "term": "Basis point",
+          "meaning": "A standard unit of measure for interest rates, equal to one-hundredth of a percentage point."
+        }
+      ],
+      "views": [],
+      "importance": "worth-knowing"
+    },
+    {
+      "category": "Thailand & Asia",
+      "title": "China complains to Japan over Taiwan economic agreement",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/east-asia/china-complains-japan-taiwan-economic-agreement-6722591",
+      "published": "2026-12-17T08:34:37+00:00",
+      "summary": "Japan and Taiwan just signed an economic agreement covering five key areas like trade easing. That sparked swift pushback from Beijing, which lodged a formal diplomatic complaint with Tokyo. China urged Japan to respect its sovereignty claims and stop crossing boundaries over Taiwan.",
+      "why_it_matters": "agreements involving Taiwan spark major diplomatic tension because China claims the island as its territory.",
+      "uncertainty": "The text does not mention how Japanese officials responded to China's formal complaint.",
+      "background": "China considers Taiwan to be part of its territory and opposes any official foreign agreements with it. Although Japan lacks formal diplomatic ties with Taiwan, the two maintain close unofficial relations.",
+      "jargon": [
+        {
+          "term": "One-China principle",
+          "meaning": "Beijing's policy stance that there is only one China, which includes Taiwan."
+        },
+        {
+          "term": "Solemn representations",
+          "meaning": "An official diplomatic protest delivered by one government to another."
+        }
+      ],
+      "views": [],
+      "importance": "worth-knowing"
+    }
+  ],
+  "briefing": {
+    "big_picture": "Global shifts are taking center stage today with landmark trade agreements and new consumer protections around artificial intelligence in schools. At the same time, political leaders continue to navigate ongoing financial negotiations and legislative vetoes.",
+    "top_pick": 2,
+    "top_pick_why": "Google's $1bn FTC settlement allows US schools and parents to opt out of AI search features to better protect children's online privacy."
+  }
+}
