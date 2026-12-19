@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T09:04:59.149031+00:00",
+  "mode": "ai",
+  "stories": [
+    {
+      "category": "Politics & World",
+      "title": "Chinese premiere of Dune: Part Three cancelled",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T08:04:25+00:00",
+      "summary": "",
+      "why_it_matters": "",
+      "uncertainty": "",
+      "background": "",
+      "jargon": [],
+      "views": [],
+      "importance": "just-for-fun"
+    },
+    {
+      "category": "Politics & World",
+      "title": "Home Office accused of ‘intimidation’ over Palestine Action film screening",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/19/home-office-accused-of-intimidation-over-palestine-action-film-screening",
+      "published": "2026-12-19T08:25:03+00:00",
+      "summary": "UK officials face accusations of intimidation after a cinema cancelled a documentary about families of pro-Palestine prisoners. The government flagged the screening to local authorities and regulators, prompting the venue to postpone the event. Officials deny ordering the cancellation, stating they merely share information to counter extremism.",
+      "why_it_matters": "State interventions in cultural venues are sparking heated debates over the limits of free expression.",
+      "uncertainty": "It remains unconfirmed whether government ministers personally approved the decision to alert regulators about the film.",
+      "background": "The UK government outlawed the activist group Palestine Action after demonstrations targeting weapons factories. Venues hosting discussions connected to banned groups face intense regulatory scrutiny under official anti-extremism guidelines.",
+      "jargon": [
+        {
+          "term": "BBFC",
+          "meaning": "The official UK organisation responsible for legally rating and age-classifying films."
+        },
+        {
+          "term": "Proscribed organisation",
+          "meaning": "A group officially banned by the government under counter-terrorism laws."
+        }
+      ],
+      "views": [
+        "Critics say the government is using regulatory bodies and counter-terror warnings to intimidate venues and censor legal speech.",
+        "Officials say alerting local authorities and regulators simply ensures public safety and prevents charities from supporting banned groups."
+      ],
+      "importance": "worth-knowing"
+    },
+    {
+      "category": "Tech",
+      "title": "007 will return - James Bond game sequel revealed to be in the works",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T18:08:57+00:00",
+      "summary": "Gamers will not face another agonizing drought for a James Bond adventure. Studio IO Interactive is already making a direct sequel to its hit game, 007 First Light. The upcoming spy mission will offer players much more freedom and bigger action sequences.",
+      "why_it_matters": "007 has found a thriving, permanent new home in modern video games.",
+      "uncertainty": "The sequel does not have a release date yet, and the lead actor has not officially signed on.",
+      "background": "James Bond is a legendary fictional British spy who has starred in blockbuster films and games for decades. The studio making this project is best known for creating stealth games that let players freely plan missions.",
+      "jargon": [
+        {
+          "term": "linear",
+          "meaning": "A game format where players must follow a single set path without branching choices."
+        },
+        {
+          "term": "set pieces",
+          "meaning": "Dramatic, highly staged action scenes designed to look visually spectacular."
+        }
+      ],
+      "views": [],
+      "importance": "just-for-fun"
+    },
+    {
+      "category": "Money",
+      "title": "Is it still affordable to study in Bristol?",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c62emdly9vqo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T07:20:07+00:00",
+      "summary": "Bristol rent has grown so brutal that some students now rely on food banks and sink-washed laundry. Official data names it the UK's most unaffordable rental city, with rooms fetching up to £385 weekly. Many young people must work multiple jobs simply to cover their basic housing costs.",
+      "why_it_matters": "Skyrocketing living expenses are forcing university students to prioritize part-time work over their degrees.",
+      "uncertainty": "",
+      "background": "University students in the UK typically rely on government loans to pay for accommodation and living essentials. In recent years, a nationwide shortage of rental properties has pushed housing prices up across many popular academic hubs.",
+      "jargon": [
+        {
+          "term": "maintenance loan",
+          "meaning": "A government loan intended to help students cover everyday living expenses like rent and food."
+        },
+        {
+          "term": "rent controls",
+          "meaning": "Government policies that limit how much landlords can charge or increase rent on properties."
+        }
+      ],
+      "views": [],
+      "importance": "worth-knowing"
+    },
+    {
+      "category": "Money",
+      "title": "End of the line for extortionate fares? Passengers react to Burnham’s rail plans",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/money/2026/dec/19/andy-burnham-rail-fare-cap-passenger-reaction",
+      "published": "2026-12-19T07:00:32+00:00",
+      "summary": "Long-distance train journeys could soon become up to 50% cheaper under a new government plan. The proposal introduces a 60p-a-mile price cap on anytime tickets starting next year. Excited passengers welcome the relief, though critics question who will fund future railway infrastructure.",
+      "why_it_matters": "cheaper train tickets could make visiting family and cross-country travel far more affordable.",
+      "uncertainty": "It remains unclear how the government will fund railway infrastructure under the proposed fare caps.",
+      "background": "British rail passengers have long faced steep fares that make traveling between cities difficult to afford. Peak-hour tickets can be substantially more expensive than off-peak options, forcing travelers to adjust their schedules. Recent plans aim to address these disparities and encourage greater use of public transit.",
+      "jargon": [
+        {
+          "term": "Anytime ticket",
+          "meaning": "A flexible train fare that permits travel at any hour, including busy rush hours."
+        },
+        {
+          "term": "Off-peak ticket",
+          "meaning": "A discounted train fare restricted to less busy travel periods."
+        }
+      ],
+      "views": [],
+      "importance": "must-know"
+    },
+    {
+      "category": "Thailand & Asia",
+      "title": "Thai dengue deaths rise but total cases down 28%",
+      "source": "Bangkok Post",
+      "url": "https://www.bangkokpost.com/thailand/general/3375285/thai-dengue-deaths-rise-but-total-cases-down-28",
+      "published": "2026-12-19T07:59:00+00:00",
+      "summary": "Thailand has recorded 56 dengue fever deaths this year, prompting officials to intensify containment efforts. Authorities warn that infections could spike during the year-end holiday period. The risk is especially elevated across Bangkok and the Central and Southern regions.",
+      "why_it_matters": "Holiday travel could trigger a dangerous surge in mosquito-borne illness across major parts of Thailand.",
+      "uncertainty": "It remains unconfirmed whether infection numbers will actually surge over the holiday season.",
+      "background": "Dengue fever is a viral infection transmitted to people through the bites of infected mosquitoes. It commonly circulates in tropical and subtropical climates, causing high fevers and severe body aches.",
+      "jargon": [
+        {
+          "term": "dengue fever",
+          "meaning": "A painful, mosquito-spread viral disease that is widespread in warm tropical climates."
+        }
+      ],
+      "views": [],
+      "importance": "must-know"
+    }
+  ],
+  "briefing": {
+    "big_picture": "Today's news highlights practical updates for everyday budgets, including a proposal to halve long-distance train fares alongside reports on steep rental costs in Bristol. Meanwhile, Thai health officials are monitoring dengue fever risks ahead of the holidays as fresh entertainment headlines emerge.",
+    "top_pick": 4,
+    "top_pick_why": "A new proposal could cut long-distance train journeys by up to 50% next year thanks to a planned 60p-a-mile price cap."
+  },
+  "learn": {
+    "term": "Price ceiling",
+    "explainer": "A price ceiling is a legal maximum limit set by authorities on how much a business can charge for a product or service. Think of it like a lid placed over a boiling pot to stop everyday costs from bubbling out of reach. Governments typically introduce these limits on essentials, such as transit fares or utility bills, to shield everyday consumers from aggressive price increases.",
+    "why_in_news": "This concept regularly resurfaces when regional leaders debate policies to cap train fares and make daily commuting more affordable."
+  }
+}
