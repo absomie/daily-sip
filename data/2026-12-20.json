@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T08:58:57.754288+00:00",
+  "mode": "ai",
+  "stories": [
+    {
+      "category": "Politics & World",
+      "title": "Dozens injured as Israel anti-government protests turn violent",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T05:48:41+00:00",
+      "summary": "Violent street clashes in Tel Aviv left dozens injured as right-wing crowds opposed Israel's new government. Demonstrators threw stones and set fires after ousted leader Benjamin Netanyahu urged resistance against the coalition. Police deployed tear gas and water cannons, arresting 45 people during the unrest.",
+      "why_it_matters": "Deep political divisions are spilling into street violence, threatening national stability under Israel's fragile new leadership.",
+      "uncertainty": "",
+      "background": "Israel's parliament recently voted out longtime leader Benjamin Netanyahu, replacing him with a new coalition led by Gadi Eisenkot. The new government relies on backing from Arab political parties. This shift in power has sparked intense anger among right-wing factions.",
+      "jargon": [
+        {
+          "term": "Knesset",
+          "meaning": "Israel's national parliament, responsible for passing laws and voting in the government."
+        },
+        {
+          "term": "Coalition government",
+          "meaning": "An alliance of different political parties teaming up to command a majority."
+        }
+      ],
+      "views": [
+        "Critics led by Benjamin Netanyahu say the new coalition relies on terrorism supporters and undermines Jewish identity.",
+        "Government officials say the opposition is stoking dangerous civil unrest and hatred simply over losing power."
+      ],
+      "importance": "worth-knowing"
+    },
+    {
+      "category": "Politics & World",
+      "title": "‘I find it bizarre’: rail passengers frustrated by delay repay inconsistencies",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/20/rail-passengers-delay-repay-inconsistencies",
+      "published": "2026-12-20T07:00:03+00:00",
+      "summary": "Train passengers delayed on the exact same platform can receive wildly different refunds depending on the operator. Some rail companies pay out after 15 minutes, while others require a 30-minute wait before offering a penny. The government plans to standardize these payouts under a unified national system.",
+      "why_it_matters": "Getting money back for delayed trains currently depends more on luck than common sense.",
+      "uncertainty": "It remains unclear when the proposed standardized compensation rules will actually take effect.",
+      "background": "Britain's rail network is split among various train operating companies running separate services. Each operator currently follows its own compensation rules when trips are disrupted. The government is moving to bring the fragmented passenger network together under a single public body.",
+      "jargon": [
+        {
+          "term": "delay repay",
+          "meaning": "A British rail policy that refunds ticket costs to passengers whose trains arrive late."
+        },
+        {
+          "term": "Great British Railways",
+          "meaning": "A planned state-owned organisation meant to oversee and run Britain's railway system."
+        }
+      ],
+      "views": [
+        "Critics say inconsistent rules force frustrated passengers to navigate dozens of different company policies.",
+        "Officials say the planned public body will deliver an automated, unified claims service for everyone."
+      ],
+      "importance": "worth-knowing"
+    },
+    {
+      "category": "Tech",
+      "title": "I asked an AI bot to make my phone calls. Here's what happened",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T00:40:33+00:00",
+      "summary": "Millions of people are now letting synthetic-voiced AI bots make real phone calls on their behalf. Over 2.6 million automated calls have hit certain US businesses since July alone. Yet some companies are already hanging up or warning that customers remain legally responsible for their bot's actions.",
+      "why_it_matters": "Handing phone chores to AI could save time, but companies may hold you liable for mistakes.",
+      "uncertainty": "Businesses and regulators are still unsure how to verify customer identities or safeguard people using bot callers.",
+      "background": "Customer service lines have long used automated recorded messages, often frustrating callers who want quick answers. Recent leaps in artificial intelligence now allow software to hold spoken conversations. People are increasingly turning to these tools to outsource everyday errands and avoid waiting on hold.",
+      "jargon": [
+        {
+          "term": "AI agent",
+          "meaning": "Software designed to complete tasks and make decisions autonomously on a user's behalf."
+        },
+        {
+          "term": "synthetic voice",
+          "meaning": "An artificially generated, computer-produced voice used to speak aloud."
+        }
+      ],
+      "views": [],
+      "importance": "worth-knowing"
+    },
+    {
+      "category": "Money",
+      "title": "BBQ was used to heat home, fire service says",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckg5rjlgnj69o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T07:40:58+00:00",
+      "summary": "Firefighters found people burning disposable barbecues indoors to keep warm as energy costs bite. Crews also reported residents turning to camping stoves, candles, and risky portable heaters for warmth. Officials warn these makeshift methods cause dangerous fires, especially with heating bills set to rise.",
+      "why_it_matters": "High energy bills are driving dangerous heating habits that put lives at severe risk.",
+      "uncertainty": "",
+      "background": "Rising energy prices have made staying warm increasingly expensive for many households. In response, regulators often set limits on unit costs and officials provide subsidies to cushion the blow.",
+      "jargon": [
+        {
+          "term": "energy price cap",
+          "meaning": "A government limit on the maximum rate energy suppliers can charge customers for gas and electricity."
+        },
+        {
+          "term": "VAT",
+          "meaning": "A consumption tax added to the price of goods and services."
+        }
+      ],
+      "views": [],
+      "importance": "must-know"
+    },
+    {
+      "category": "Money",
+      "title": "‘Bazooka’? ‘melon’? It doesn’t matter what it is, a family safe word could protect you from AI scams",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/money/2026/dec/20/family-safe-word-protect-yourself-from-ai-voice-scams",
+      "published": "2026-12-20T07:00:03+00:00",
+      "summary": "Hearing a loved one's voice on the phone is no longer proof you are actually speaking to them. Scammers can now clone audio from social media videos to stage convincing real-time calls for money. Experts recommend agreeing on a secret family safe word to instantly spot these artificial intelligence impostors.",
+      "why_it_matters": "A simple secret phrase can stop high-tech scammers from draining your family's savings.",
+      "uncertainty": "",
+      "background": "Phone scams traditionally relied on awkward text messages or generic stories pretending to be a relative in trouble. Recent artificial intelligence tools have made it simple to accurately mimic real voices and appearances using clips posted online. Because these fakes sound so authentic, standard security questions are often no longer enough.",
+      "jargon": [
+        {
+          "term": "Deepfake",
+          "meaning": "Digitally manipulated video or audio that convincingly replaces a person's likeness or voice using artificial intelligence."
+        },
+        {
+          "term": "Voice cloning",
+          "meaning": "Using artificial intelligence software to copy someone's unique voice from a short recorded audio clip."
+        }
+      ],
+      "views": [],
+      "importance": "must-know"
+    },
+    {
+      "category": "Thailand & Asia",
+      "title": "Thai graduates shun job market amid labour shortages",
+      "source": "Bangkok Post",
+      "url": "https://www.bangkokpost.com/thailand/general/3375696/thai-graduates-shun-job-market-amid-labour-shortages",
+      "published": "2026-12-20T07:08:00+00:00",
+      "summary": "",
+      "why_it_matters": "",
+      "uncertainty": "",
+      "background": "",
+      "jargon": [],
+      "views": [],
+      "importance": "worth-knowing"
+    }
+  ],
+  "briefing": {
+    "big_picture": "Today's updates highlight practical safety and finances, from protecting your household against cloned-voice phone scams to avoiding hazardous makeshift heating methods indoors. At the same time, new technology is making waves in daily routines as artificial intelligence handles millions of calls on behalf of consumers.",
+    "top_pick": 4,
+    "top_pick_why": "With scammers now able to clone familiar voices using audio from social media, setting a simple family safe word is an easy, practical step to keep your money safe."
+  }
+}
