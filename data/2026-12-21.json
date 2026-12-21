@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T10:19:23.539802+00:00",
+  "mode": "ai",
+  "stories": [
+    {
+      "category": "Politics & World",
+      "title": "Ukraine says strikes on Putin's Crimean Bridge halted traffic",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T09:41:29+00:00",
+      "summary": "Ukraine unleashed a multi-stage attack on the Kerch Bridge, striking the railway section over 20 times. The strikes halted heavy rail traffic, forcing long-distance train travelers to use ferries instead. Ukrainian forces carried out the raid to sever a vital Russian military supply line.",
+      "why_it_matters": "Disrupting this crossing severely limits Russia's ability to move troops and weapons into southern Ukraine.",
+      "uncertainty": "Ukraine has not commented on Moscow's claim of a successful strike on a bridge in Zaporizhzhia.",
+      "background": "Russia built the bridge to connect its mainland to Crimea after annexing the peninsula. The structure serves as both a key military logistics route and a prominent symbol of Russian control. Ukraine has repeatedly targeted the crossing throughout the war to isolate occupied territory.",
+      "jargon": [
+        {
+          "term": "Kerch Strait",
+          "meaning": "A narrow waterway that connects the Black Sea to the Sea of Azov."
+        }
+      ],
+      "views": [
+        "Ukrainian officials say the bridge is an enemy supply route that belongs at the bottom of the sea.",
+        "Russian-installed authorities report that Ukraine launched hundreds of drones and emphasize that alternate transit routes remain active."
+      ]
+    },
+    {
+      "category": "Politics & World",
+      "title": "Men who sexually abused Joanne Young due to be sentenced alongside former husband – latest updates",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/uk-news/live/2026/dec/21/joanne-young-philip-young-sentencing-drug-rape-wife-latest-news-updates",
+      "published": "2026-12-21T09:34:34+00:00",
+      "summary": "Philip Young, a former councillor, secretly drugged his wife and invited strangers online to sexually abuse her. He and five other convicted men are now facing sentencing at Winchester Crown Court. The survivor, Joanne Young, waived her anonymity to read an impact statement in court.",
+      "why_it_matters": "The case highlights urgent calls to close legal loopholes regarding third-party consent in sexual abuse.",
+      "uncertainty": "The specific lengths of the prison sentences handed down to the men remain unannounced.",
+      "background": "Under UK law, victims of sexual offences are automatically granted lifelong anonymity unless they explicitly waive it. Legal consent must come directly from the person involved, meaning a third party cannot grant permission on someone else's behalf.",
+      "jargon": [
+        {
+          "term": "victim impact statement",
+          "meaning": "A statement given to the court describing the personal harm and trauma caused by a crime."
+        }
+      ],
+      "views": []
+    },
+    {
+      "category": "Tech",
+      "title": "I asked an AI bot to make my phone calls. Here's what happened",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T00:40:33+00:00",
+      "summary": "",
+      "why_it_matters": "",
+      "uncertainty": "",
+      "background": "",
+      "jargon": [],
+      "views": []
+    },
+    {
+      "category": "Money",
+      "title": "Controversial park homes fee could be scrapped",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6lymmylrm8mo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T05:59:06+00:00",
+      "summary": "",
+      "why_it_matters": "",
+      "uncertainty": "",
+      "background": "",
+      "jargon": [],
+      "views": []
+    },
+    {
+      "category": "Money",
+      "title": "Buy now, pay later loans being used more and more for groceries",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6071666-e1/buy-now-pay-later-loans-being-used-more-and-more-for-groceries",
+      "published": "2026-12-19T22:19:17+00:00",
+      "summary": "",
+      "why_it_matters": "",
+      "uncertainty": "",
+      "background": "",
+      "jargon": [],
+      "views": []
+    },
+    {
+      "category": "Thailand & Asia",
+      "title": "Australian journalist believes rights violated during Thai detention",
+      "source": "Bangkok Post",
+      "url": "https://www.bangkokpost.com/thailand/general/3376274/australian-journalist-believes-rights-violated-during-thai-detention",
+      "published": "2026-12-21T08:41:00+00:00",
+      "summary": "",
+      "why_it_matters": "",
+      "uncertainty": "",
+      "background": "",
+      "jargon": [],
+      "views": []
+    }
+  ]
+}
