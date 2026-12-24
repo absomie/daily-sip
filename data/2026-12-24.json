@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T09:42:11.568959+00:00",
+  "mode": "ai",
+  "stories": [
+    {
+      "category": "Politics & World",
+      "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T08:44:03+00:00",
+      "summary": "Ukrainians are experiencing brief moments of silence as a short holiday ceasefire between Russia and Ukraine holds. Intense bombardments killed at least 16 people across several cities right before the truce took effect. It is the first of three holiday pauses, though many citizens remain deeply skeptical of lasting peace.",
+      "why_it_matters": "A temporary holiday pause offers brief relief to civilians, but long-term peace remains uncertain.",
+      "uncertainty": "It is unclear when reported Ukrainian drone strikes hit two Russian regions following the start of the truce.",
+      "background": "Russia launched a full-scale invasion of Ukraine, initiating years of ongoing conflict. Previous holiday ceasefires have routinely faced reports of violations from both sides.",
+      "jargon": [
+        {
+          "term": "Orthodox Christmas",
+          "meaning": "A religious holiday celebrated in January by Eastern Orthodox Christians following the Julian calendar."
+        }
+      ],
+      "views": [],
+      "importance": "must-know"
+    },
+    {
+      "category": "Politics & World",
+      "title": "Race-fixers give greyhounds cocaine or tight jackets, documentary claims",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/news/2026/dec/24/race-fixers-give-greyhounds-cocaine-or-tight-jackets-documentary-claims",
+      "published": "2026-12-24T09:00:02+00:00",
+      "summary": "Handlers reportedly fix greyhound races by giving dogs cocaine or exhausting them on treadmills beforehand. Undercover footage also showed animals suffering tight muzzles, cramped kennels, and severe track injuries. British lawmakers are now urging the gambling regulator to investigate these animal abuse and race-fixing claims.",
+      "why_it_matters": "allegations of animal abuse and race-fixing have sparked calls for a gambling inquiry.",
+      "uncertainty": "It remains unconfirmed whether the footage shows actual track practices or just risk training discussions.",
+      "background": "Greyhound racing is legal in England, though Scotland and Wales have banned it due to welfare concerns. Tracks must follow specific rules regarding animal housing and safety, but the industry largely monitors itself.",
+      "jargon": [
+        {
+          "term": "Race-fixing",
+          "meaning": "Illegally manipulating a race outcome to control betting results."
+        },
+        {
+          "term": "Self-regulation",
+          "meaning": "An arrangement where an industry sets and enforces its own rules instead of external government supervision."
+        }
+      ],
+      "views": [
+        "Critics say undercover footage exposes severe animal abuse and routine race manipulation for gambling profits.",
+        "Towcester Racecourse says the recorded employee was merely describing potential risks staff are trained to monitor."
+      ],
+      "importance": "worth-knowing"
+    },
+    {
+      "category": "Tech",
+      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-23T23:54:02+00:00",
+      "summary": "SpaceX restricted Starlink satellite internet speeds in Ukraine after claiming the military conducted unauthorized drone operations. The company later restored service in Ukrainian-controlled territory while maintaining limits in Russian-occupied regions. Ukrainian officials stated satellite access remains critical for defending against aerial attacks.",
+      "why_it_matters": "military operations can face sudden disruptions when depending on commercial technology during conflict.",
+      "uncertainty": "The US Department of Defense has not confirmed whether SpaceX's internet restrictions matched its contract terms.",
+      "background": "Starlink is a satellite internet service operated by SpaceX that provides high-speed web access. Ukraine has relied heavily on the network for communications and defense throughout Russia's invasion.",
+      "jargon": [
+        {
+          "term": "Starlink",
+          "meaning": "A network of space satellites that delivers internet access to ground locations."
+        },
+        {
+          "term": "Throttling",
+          "meaning": "Intentionally slowing down the speed of an internet connection."
+        }
+      ],
+      "views": [],
+      "importance": "must-know"
+    },
+    {
+      "category": "Money",
+      "title": "'Isolating' but 'hopeful': Making the most of Christmas without a job",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cr62p6vgvjyxo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T07:51:44+00:00",
+      "summary": "Over 981,000 young people in the UK are currently out of work or education. Meanwhile, seasonal job postings have dropped by 43 percent compared to pre-pandemic levels. This leaves many young job seekers struggling with holiday costs and social pressure.",
+      "why_it_matters": "Fewer available jobs make the holiday season extra tough for unemployed young people.",
+      "uncertainty": "It is unclear whether temporary seasonal roles will turn into permanent contracts for applicants.",
+      "background": "Young people who are not in education, employment, or training are commonly referred to as NEETs. Official reviews have recently suggested wide-reaching changes to help more young adults enter the workforce.",
+      "jargon": [
+        {
+          "term": "Neet",
+          "meaning": "A young person who is currently not in education, employment, or training."
+        },
+        {
+          "term": "Universal Credit",
+          "meaning": "A monthly government benefit payment in the UK to assist with living expenses."
+        }
+      ],
+      "views": [],
+      "importance": "worth-knowing"
+    },
+    {
+      "category": "Money",
+      "title": "Santa rally drives London stock market towards record high; Imperial Brands ‘minded to recommend’ £30bn takeover offer – business live",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates",
+      "published": "2026-12-24T08:57:06+00:00",
+      "summary": "Imperial Brands is leaning toward accepting a £30 billion takeover bid from rival tobacco companies. However, an analyst reported by The Guardian called the offer disappointing for current shareholders. Meanwhile, European stock markets are climbing toward record highs as global trade tensions ease.",
+      "why_it_matters": "Holiday optimism and major corporate deals are currently boosting global stock market confidence.",
+      "uncertainty": "It remains unclear whether the potential buyers will make a firm offer before the January deadline.",
+      "background": "Stock markets often experience a seasonal end-of-year boost as trading activity slows down over the holidays. Meanwhile, global markets closely react to ongoing trade agreements between major world economies.",
+      "jargon": [
+        {
+          "term": "Santa rally",
+          "meaning": "A tendency for stock market prices to rise during the final trading days of December."
+        },
+        {
+          "term": "Intrinsic value",
+          "meaning": "The actual underlying financial worth of a company, regardless of its current market price."
+        }
+      ],
+      "views": [],
+      "importance": "worth-knowing"
+    },
+    {
+      "category": "Thailand & Asia",
+      "title": "Singapore police shoot bus driver dead after road mayhem",
+      "source": "Bangkok Post",
+      "url": "https://www.bangkokpost.com/world/3378230/singapore-police-shoot-bus-driver-dead-after-road-mayhem",
+      "published": "2026-12-24T08:48:00+00:00",
+      "summary": "Police in Singapore shot a bus driver after his chaotic driving hurt 21 people on expressways. The man, who had a history of mental illness, later died at a hospital. Officials reported that he acted alone and the incident was not related to terrorism.",
+      "why_it_matters": "Authorities used rare lethal force to end a dangerous expressway rampage in Singapore.",
+      "uncertainty": "The driver's specific identity and the exact trigger for his actions remain unannounced.",
+      "background": "Police shootings are extremely rare in Singapore, where public safety is strictly maintained. Tactical officers were deployed after the driver repeatedly rammed vehicles and ignored police warnings to stop.",
+      "jargon": [
+        {
+          "term": "Lethal force",
+          "meaning": "The use of deadly weapons, such as firearms, by police officers to stop severe threats."
+        },
+        {
+          "term": "Special Operations Command",
+          "meaning": "A tactical police unit specially trained to respond to dangerous, high-risk emergencies."
+        }
+      ],
+      "views": [],
+      "importance": "worth-knowing"
+    }
+  ],
+  "briefing": {
+    "big_picture": "Today's news brings a mix of brief respite and economic shifts, marked by a short holiday ceasefire holding in Ukraine and stock markets climbing toward record highs. Elsewhere, updates in tech access, labor challenges, and consumer investigations highlight the changing issues impacting communities worldwide.",
+    "top_pick": 0,
+    "top_pick_why": "It details a rare holiday ceasefire bringing brief moments of quiet to Ukraine, providing a critical pause in the ongoing conflict."
+  }
+}
