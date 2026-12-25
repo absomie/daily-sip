@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T09:51:04.383503+00:00",
+  "mode": "ai",
+  "stories": [
+    {
+      "category": "Politics & World",
+      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-25T09:02:53+00:00",
+      "summary": "A temporary holiday truce has quieted Ukraine's skies, though smaller ground attacks continue on both sides. Both nations reported scattered strikes and casualties, but major missile barrages were paused. This fragile pause marks the first of three planned holiday ceasefires.",
+      "why_it_matters": "A brief pause in fighting offers civilians a rare moment of relief during the holidays.",
+      "uncertainty": "It remains unclear whether reported deadly strikes in Russian border regions happened before or after the truce began.",
+      "background": "Russia launched a full-scale invasion of Ukraine in February 2022 and currently controls about a fifth of Ukrainian territory. The United States recently brokered short holiday pauses to provide brief periods of calm.",
+      "jargon": [
+        {
+          "term": "Ceasefire",
+          "meaning": "A temporary agreement between opposing sides to stop active fighting and military strikes."
+        },
+        {
+          "term": "Urbi et Orbi",
+          "meaning": "A traditional blessing and address delivered by the Pope to Rome and the wider world."
+        }
+      ],
+      "views": [
+        "Ukraine's European allies say this pause provides a rare opportunity to move toward a more permanent peace.",
+        "The Kremlin says it has not engaged in discussions to extend the short-term truce."
+      ],
+      "importance": "must-know"
+    },
+    {
+      "category": "Politics & World",
+      "title": "Mainland Australia experiences rare Christmas snow in midst of summer",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer",
+      "published": "2026-12-25T08:50:57+00:00",
+      "summary": "Parts of southeastern Australia woke up to rare summer snow just in time for Christmas. A sudden blast of chilly Antarctic air rapidly swept away an intense heatwave across the region. Meanwhile, western Europe is facing unusual winter warmth, and South America was battered by violent storms.",
+      "why_it_matters": "wild weather patterns are flipping seasonal expectations upside down across several continents this week.",
+      "uncertainty": "It remains unconfirmed whether parts of the United Kingdom will officially break the national Christmas temperature record.",
+      "background": "Because seasons are reversed across hemispheres, December typically brings peak summer heat to Australia and chilly winter weather to Europe. Dramatic temperature swings happen when large atmospheric pressure systems steer polar air toward warmer regions or drag tropical air into colder zones.",
+      "jargon": [
+        {
+          "term": "mesoscale convective complex",
+          "meaning": "A vast, organized cluster of severe thunderstorms that can span hundreds of miles."
+        },
+        {
+          "term": "wind shear",
+          "meaning": "A sharp change in wind speed or direction over a short atmospheric distance."
+        }
+      ],
+      "views": [],
+      "importance": "worth-knowing"
+    },
+    {
+      "category": "Tech",
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T16:40:54+00:00",
+      "summary": "A Dutch court abruptly halted sales of Meta's smart glasses over fears they secretly record strangers. The ruling also forbids the tech giant from using videos of local residents to train AI. Meta plans to appeal, arguing its gadgets offer stronger privacy protections than typical smartphones.",
+      "why_it_matters": "Courts are drawing stricter boundaries around wearable tech that can quietly record everyone around you.",
+      "uncertainty": "It remains unconfirmed whether current owners are legally permitted to continue wearing their glasses.",
+      "background": "Meta partnered with major eyewear brands to create stylish glasses equipped with built-in cameras and artificial intelligence. While supporters value the hands-free tech for accessibility, critics have long warned that covert filming invades public privacy.",
+      "jargon": [
+        {
+          "term": "GDPR",
+          "meaning": "A strict European Union law regulating how companies collect, store, and process personal data."
+        }
+      ],
+      "views": [],
+      "importance": "worth-knowing"
+    },
+    {
+      "category": "Money",
+      "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-25T08:19:46+00:00",
+      "summary": "Skipping a traditional turkey roast lets one off-grid family avoid draining their solar power on Christmas. Instead, they celebrate with secondhand gifts, steak pie, and dips in a wood-fired tub. Built mostly from recycled junk, their mortgage-free home cost roughly £35,000 to construct.",
+      "why_it_matters": "Giving up modern grid conveniences can eliminate utility bills and debt entirely.",
+      "uncertainty": "",
+      "background": "Living off-grid means generating your own utilities without relying on public infrastructure like electricity cables or water pipes. Many people explore this lifestyle to lessen their environmental impact and dodge volatile energy costs.",
+      "jargon": [
+        {
+          "term": "off-grid",
+          "meaning": "Living disconnected from public utilities such as electrical grids, municipal water, and gas lines."
+        }
+      ],
+      "views": [],
+      "importance": "just-for-fun"
+    },
+    {
+      "category": "Money",
+      "title": "How this year's spending compares to previous years and predictions for the future",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6088930/how-this-years-spending-compares-to-previous-years-and-predictions-for-the-future",
+      "published": "2026-12-24T09:46:52+00:00",
+      "summary": "Adults and teens drove a surprise boom in toy sales this holiday season, snapping up collectibles and Legos. Overall holiday spending is projected to top $1 trillion, setting new records despite climbing living costs. However, shoppers are saving less and leaning on credit to afford the cheer.",
+      "why_it_matters": "Consumer spending drives most of the economy, but buyers are leaning heavily on debt.",
+      "uncertainty": "Experts note it remains unclear whether high holiday spending reflects true financial security or just seasonal splurging.",
+      "background": "The year-end shopping season is traditionally the most critical period of the year for retailers. How much everyday people spend offers economists a major snapshot of overall economic health.",
+      "jargon": [
+        {
+          "term": "buy now, pay later",
+          "meaning": "A financing option allowing shoppers to take items home immediately and pay across future installments."
+        }
+      ],
+      "views": [],
+      "importance": "must-know"
+    },
+    {
+      "category": "Thailand & Asia",
+      "title": "Tiger sightings prompt cancellation of Lampang trail running event",
+      "source": "Bangkok Post",
+      "url": "https://www.bangkokpost.com/thailand/general/3378547/tiger-sightings-prompt-cancellation-of-lampang-trail-running-event",
+      "published": "2026-12-25T07:52:00+00:00",
+      "summary": "",
+      "why_it_matters": "",
+      "uncertainty": "",
+      "background": "",
+      "jargon": [],
+      "views": [],
+      "importance": "just-for-fun"
+    }
+  ],
+  "briefing": {
+    "big_picture": "A temporary holiday truce has brought a welcome pause to major missile barrages in Ukraine, while unusual weather delivers summer snow to Australia. Closer to home, shoppers are setting record holiday spending numbers even as many lean on credit to cover the costs.",
+    "top_pick": 4,
+    "top_pick_why": "Holiday spending is projected to cross the $1 trillion mark for the first time, offering a clear look at how households are balancing celebrations with rising living costs."
+  },
+  "learn": {
+    "term": "Data privacy regulation",
+    "explainer": "Data privacy regulations are legal rules that control how companies collect, store, and use personal information. Think of it like a privacy curtain for your home: you choose when to pull it back, and strangers cannot legally peek inside without your explicit permission. When wearable gadgets record video or audio, these rules step in to protect people from being tracked or monitored without their consent.",
+    "why_in_news": "This concept is in the news after the Netherlands banned sales of Meta smart glasses, highlighting how governments restrict new tech that might compromise personal privacy."
+  }
+}
