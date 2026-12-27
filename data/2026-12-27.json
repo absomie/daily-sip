@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T09:44:58.391598+00:00",
+  "mode": "ai",
+  "stories": [
+    {
+      "category": "Politics & World",
+      "title": "Beirut flights to resume after street protests stopped air travel",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T09:18:03+00:00",
+      "summary": "Protesters blocked Beirut's airport roads, forcing travellers to haul their luggage past burning tires and rubble. The disruption followed government efforts to disarm Hezbollah after seizing half a tonne of explosives. Airport authorities initially halted flights until Monday, but flights resumed early on Sunday after staff routes cleared.",
+      "why_it_matters": "Government efforts to disarm Hezbollah are sparking severe road blockades and escalating political turmoil in Lebanon.",
+      "uncertainty": "It remains unclear whether the government and Hezbollah will reach a compromise before unrest escalates further.",
+      "background": "Hezbollah is an Iran-backed political party and armed group based in Lebanon that insists its weapons protect the country from Israel. However, critics argue the group operates on behalf of foreign interests and drags the nation into dangerous conflicts.",
+      "jargon": [
+        {
+          "term": "Hezbollah",
+          "meaning": "An Iran-backed Shia political party and militant organization based in Lebanon."
+        },
+        {
+          "term": "Maronite Patriarch",
+          "meaning": "The leader of Lebanon's Maronite Christian church, a prominent religious and social authority."
+        }
+      ],
+      "views": [
+        "Supporters say Hezbollah requires weapons to act as an effective resistance force protecting Lebanon from Israel.",
+        "Critics say Hezbollah serves Iranian interests and drags the nation into unwanted conflict while defying state authority."
+      ],
+      "importance": "must-know"
+    },
+    {
+      "category": "Politics & World",
+      "title": "Vinyl revival: UK record sales on track to have risen by up to 10% this year",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/music/2026/dec/27/vinyl-revival-uk-record-sales-cds-music-format",
+      "published": "2026-12-27T08:00:45+00:00",
+      "summary": "Vinyl records could soon surpass CDs as the top physical music format after nearly two decades of growth. UK sales are projected to hit 8.3 million records this year, fueling a boom in independent shops. Physical purchases remain crucial for chart toppers because official rules heavily discount streaming numbers compared to physical albums.",
+      "why_it_matters": "Vinyl is enjoying a massive comeback, driving store openings and helping artists hit top chart spots.",
+      "uncertainty": "It remains unconfirmed whether vinyl will officially surpass CD sales volumes by next year.",
+      "background": "Vinyl records were once the dominant music format before compact discs and digital streaming took over. After sales dropped to historic lows, a revival began through collector demand and special store events. Today, listeners across generations are buying physical records again.",
+      "jargon": [
+        {
+          "term": "Physical format",
+          "meaning": "Tangible music media like vinyl records or CDs, as opposed to digital streaming."
+        },
+        {
+          "term": "Record Store Day",
+          "meaning": "An annual event where independent record shops host live performances and sell exclusive vinyl releases."
+        }
+      ],
+      "views": [],
+      "importance": "just-for-fun"
+    },
+    {
+      "category": "Tech",
+      "title": "German voice actors who fear being dubbed out of existence by AI",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T00:15:05+00:00",
+      "summary": "Iconic German voice actors are losing long-term Hollywood roles after refusing to sign AI contracts with Netflix. One performer is even suing the streaming giant, alleging it trained artificial intelligence on his voice without consent. While a union negotiated higher royalties, critics say actors must accept voice cloning just to keep working.",
+      "why_it_matters": "Voice actors are being forced to risk their livelihoods to protect their voices from AI duplication.",
+      "uncertainty": "It remains unclear what will ultimately happen to recorded voice data under the newly negotiated Netflix contract.",
+      "background": "In Germany, foreign television shows and movies are almost universally dubbed into the local language. Dubbing artists typically voice the same Hollywood stars for their entire careers, becoming iconic cultural figures to local audiences.",
+      "jargon": [
+        {
+          "term": "Synchronsprecher",
+          "meaning": "The German term for a dubbing actor who provides local voiceovers for foreign stars."
+        },
+        {
+          "term": "Voice cloning",
+          "meaning": "Using artificial intelligence software to generate a synthetic replica of a real person's voice."
+        }
+      ],
+      "views": [],
+      "importance": "worth-knowing"
+    },
+    {
+      "category": "Money",
+      "title": "The woman who went from bankruptcy to helping others with money woes",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddlx1gnz5o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T07:22:19+00:00",
+      "summary": "Organizers of a microloan scheme expected 60% of high-risk borrowers to default, but only 27% did. The pilot helped people shut out of mainstream lending rebuild their credit scores. One recipient, Joy Edwards, recovered from bankruptcy and now helps her community manage household finances.",
+      "why_it_matters": "Small targeted loans and community support can help people with poor credit rebuild financial independence.",
+      "uncertainty": "Research shows mixed results regarding the overall effectiveness and risks of microloans for debt-struggling borrowers.",
+      "background": "Credit unions are financial cooperatives that offer loans and savings options to local communities. Having a very low credit rating often blocks individuals from standard borrowing, making recovery from financial emergencies difficult.",
+      "jargon": [
+        {
+          "term": "Microloan",
+          "meaning": "A very small loan given to help individuals who cannot access traditional bank credit."
+        },
+        {
+          "term": "Credit union",
+          "meaning": "A member-owned financial organization that offers affordable savings and borrowing services."
+        }
+      ],
+      "views": [],
+      "importance": "worth-knowing"
+    },
+    {
+      "category": "Money",
+      "title": "How AI companies can avoid paying their fair share",
+      "source": "NPR",
+      "url": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
+      "published": "2026-12-25T12:00:00+00:00",
+      "summary": "The booming AI industry heavily drives the U.S. economy, but its tax bills could remain surprisingly low. A new paper outlines nine methods these tech companies can use to minimize taxes. That is largely because the government collects less tax on investment returns than on wages.",
+      "why_it_matters": "Huge economic gains from the AI boom might generate surprisingly little revenue for the government.",
+      "uncertainty": "",
+      "background": "Capital income refers to earnings generated from investments rather than traditional wages. In the U.S., collecting taxes on investment returns is generally less effective than collecting taxes on worker paychecks.",
+      "jargon": [
+        {
+          "term": "capital income",
+          "meaning": "Money earned from investment returns rather than traditional wages or salaries."
+        }
+      ],
+      "views": [],
+      "importance": "worth-knowing"
+    },
+    {
+      "category": "Thailand & Asia",
+      "title": "14 warrants out in Krabi human trafficking case, five arrests",
+      "source": "Bangkok Post",
+      "url": "https://www.bangkokpost.com/thailand/general/3379067/14-warrants-out-in-krabi-human-trafficking-case-five-arrests",
+      "published": "2026-12-27T09:07:00+00:00",
+      "summary": "",
+      "why_it_matters": "",
+      "uncertainty": "",
+      "background": "",
+      "jargon": [],
+      "views": [],
+      "importance": "worth-knowing"
+    }
+  ],
+  "briefing": {
+    "big_picture": "Today's news highlights evolving trends in technology, finance, and travel, from AI changing the voice acting industry to microloans helping people rebuild their credit scores. Meanwhile, flight services in Beirut are getting back on schedule and vinyl records continue a steady comeback.",
+    "top_pick": 3,
+    "top_pick_why": "This story shows how an innovative microloan pilot is successfully helping individuals shut out of traditional banking rebuild their finances and credit."
+  }
+}
