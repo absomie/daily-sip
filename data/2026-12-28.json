@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T10:38:56.809511+00:00",
+  "mode": "ai",
+  "stories": [
+    {
+      "category": "Politics & World",
+      "title": "Why has the US struck Cuba and what do we know so far?",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-28T10:28:26+00:00",
+      "summary": "American fighter jets dropped 32 bombs on Cuba's capital overnight, targeting a military facility in Havana's port. US officials claim the strike destroyed a drone program threatening American safety. Cuban officials condemned the operation, stating the attack violates international law and their sovereignty.",
+      "why_it_matters": "A direct US military attack on Cuba sharply escalates long-standing tensions between the two nations.",
+      "uncertainty": "US officials posted images of alleged attack drones but provided no further details.",
+      "background": "Relations between both nations have long been strained over political differences and sanctions. The United States recently intensified economic pressure by blockading oil shipments to the island.",
+      "jargon": [
+        {
+          "term": "precision strike",
+          "meaning": "A targeted military attack intended to destroy a specific target with minimal outside damage."
+        },
+        {
+          "term": "sovereignty",
+          "meaning": "A country's independent right to govern its own territory without outside interference."
+        }
+      ],
+      "views": [
+        "US officials say the strike was necessary to eliminate offensive drones threatening national security.",
+        "Cuban officials say the military aggression violates international law and disrespects their national sovereignty."
+      ],
+      "importance": "must-know"
+    },
+    {
+      "category": "Politics & World",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-28T08:29:23+00:00",
+      "summary": "Donald Trump announced he will refuse to sign a unanimous bill restricting AI chip exports. He warned the legislation is hostile to Beijing and risks triggering a major trade war. Still, he plans to let the measure take effect without his official signature.",
+      "why_it_matters": "US export restrictions on microchips are causing friction with key global allies and China.",
+      "uncertainty": "It remains unclear how Beijing will officially respond after the Chinese embassy did not immediately comment.",
+      "background": "The United States has grown increasingly concerned about foreign adversaries acquiring sensitive domestic technology. This legislation consolidates several proposed bills aimed at keeping advanced microchip equipment out of foreign hands. Meanwhile, Washington maintains a delicate diplomatic balance between Beijing and Taiwan, where most microchips are manufactured.",
+      "jargon": [
+        {
+          "term": "Export controls",
+          "meaning": "Government rules that limit selling specific goods, technology, or equipment to foreign countries."
+        },
+        {
+          "term": "Rare earths",
+          "meaning": "Specialized minerals essential for manufacturing high-tech electronics, computer chips, and modern hardware."
+        }
+      ],
+      "views": [
+        "Supporters say the bill protects national security and safeguards the American technology sector.",
+        "Critics say the export limits threaten global supply chains and could spark a severe trade war."
+      ],
+      "importance": "worth-knowing"
+    },
+    {
+      "category": "Tech",
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-28T03:37:58+00:00",
+      "summary": "Singapore has charged tech firm Megaspeed over an alleged plot to illegal transfer $162 million of Nvidia servers. The company is linked to a spy scandal involving an affair with Nvidia's chief executive. US authorities are also investigating whether Megaspeed illegally diverted advanced hardware to China.",
+      "why_it_matters": "Global authorities are cracking down on illegal tech transfers during an intense US-China artificial intelligence competition.",
+      "uncertainty": "US officials suspect a former Megaspeed executive was a Chinese spy, a claim that Beijing has denied.",
+      "background": "Advanced computer chips sit at the center of modern artificial intelligence development. To prevent foreign adversaries from acquiring powerful technology, governments use strict export rules to regulate how hardware moves across international borders.",
+      "jargon": [
+        {
+          "term": "Export controls",
+          "meaning": "Government rules restricting the transfer of specific technologies, goods, or software to targeted foreign countries."
+        },
+        {
+          "term": "Criminal proceeds",
+          "meaning": "Money, assets, or property obtained directly through illegal activities."
+        }
+      ],
+      "views": [],
+      "importance": "worth-knowing"
+    },
+    {
+      "category": "Money",
+      "title": "From AI crash to El Niño: five threats to the global economy in 2027",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+      "published": "2026-12-26T08:00:16+00:00",
+      "summary": "A deflating artificial intelligence bubble could soon hit major tech-exporting nations like South Korea. Meanwhile, an unusually powerful El Niño weather system threatens to disrupt global crop yields. Analysts warn that ongoing French political uncertainty and energy shocks could further hamper worldwide economic growth.",
+      "why_it_matters": "Multiple unpredictable forces could disrupt global economic resilience in the coming year.",
+      "uncertainty": "It remains unclear how far major stock indexes will fall as tech investment slows down.",
+      "background": "The global economy relies on steady investments, international trade, and stable climate conditions to keep growing smoothly. When major industries face sudden cooling or geopolitical conflicts arise, consumer spending and market stability often suffer.",
+      "jargon": [
+        {
+          "term": "Wealth effect",
+          "meaning": "When people spend less money because the overall value of their investment portfolios decreases."
+        },
+        {
+          "term": "El Niño",
+          "meaning": "A recurring natural climate pattern that causes severe weather events like droughts and heavy rainfall."
+        }
+      ],
+      "views": [],
+      "importance": "must-know"
+    },
+    {
+      "category": "Money",
+      "title": "The price of oil and gas saw wild fluctuations in 2026",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/27/nx-s1-6078224/the-price-of-oil-and-gas-saw-wild-fluctuations-in-2026",
+      "published": "2026-12-27T13:09:44+00:00",
+      "summary": "U.S. gas prices surged sharply after a joint military strike on Iran disrupted key global oil routes. High fuel costs squeezed consumers, boosted oil profits, and hurt Republicans in midterm elections. Prices recently eased due to lower winter demand and alternative pipeline supply.",
+      "why_it_matters": "Conflict in major oil-producing regions directly drives up everyday costs for shipping and consumer goods.",
+      "uncertainty": "Energy analysts note future fuel market stability remains unclear because ongoing conflicts in Iran and Ukraine are volatile.",
+      "background": "Global oil prices depend heavily on shipping routes and supply levels from major producing nations. Conflict in key supply areas can quickly reduce market availability and raise costs worldwide. When fuel prices jump, transportation costs for shipping food and goods also increase.",
+      "jargon": [
+        {
+          "term": "Strait of Hormuz",
+          "meaning": "A narrow maritime passage crucial for transporting a large share of global oil supply."
+        },
+        {
+          "term": "Oil glut",
+          "meaning": "An oversupply of oil in the market that exceeds consumer demand."
+        }
+      ],
+      "views": [],
+      "importance": "worth-knowing"
+    },
+    {
+      "category": "Thailand & Asia",
+      "title": "Why Sheikh Hasina's attempt to return is dividing Bangladesh",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-28T07:11:29+00:00",
+      "summary": "Ousted leader Sheikh Hasina has travelled to the border to re-enter Bangladesh despite facing a death sentence. Authorities warned she will be arrested immediately over a deadly 2024 crackdown on protesters. Recent violent clashes between her loyal supporters and opponents have already resulted in several deaths.",
+      "why_it_matters": "Her return threatens to trigger severe political violence and instability across Bangladesh.",
+      "uncertainty": "It remains unclear whether Sheikh Hasina will successfully cross the border into Bangladesh.",
+      "background": "Sheikh Hasina served as prime minister of Bangladesh for two decades before fleeing during a mass uprising. While in office, she oversaw economic growth but faced accusations of suppressing dissent and jailing rivals. A special tribunal later sentenced her to death in her absence.",
+      "jargon": [
+        {
+          "term": "Extradite",
+          "meaning": "To officially hand over an accused or convicted person to another country."
+        },
+        {
+          "term": "Enforced disappearances",
+          "meaning": "When state agents secretly detain or abduct people without legal acknowledgment."
+        }
+      ],
+      "views": [],
+      "importance": "worth-knowing"
+    }
+  ],
+  "briefing": {
+    "big_picture": "Today's headlines highlight major international developments, ranging from a U.S. military strike in Cuba to political unrest along Bangladesh's border. At the same time, global markets face ongoing shifts tied to fuel costs, tech export limits, and potential future economic risks.",
+    "top_pick": 0,
+    "top_pick_why": "The overnight U.S. airstrike on a Cuban port facility is a major international event with direct implications for global security."
+  }
+}
