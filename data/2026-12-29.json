@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T10:26:56.733386+00:00",
+  "mode": "ai",
+  "stories": [
+    {
+      "category": "Politics & World",
+      "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T09:13:04+00:00",
+      "summary": "Only one person survived after a Nigerian commercial aircraft crashed while approaching an airport on Monday. Four crew members, including a Ukrainian pilot, died in the tragic accident near Owerri. The plane carried no passengers and was flying in from Abuja to pick them up.",
+      "why_it_matters": "A fatal crash brings renewed scrutiny to commercial aviation safety across Nigeria's domestic flight routes.",
+      "uncertainty": "Officials have not yet determined what caused the aircraft to lose contact and crash.",
+      "background": "Nigeria experienced multiple catastrophic air disasters throughout the 2000s and early 2010s. In response, aviation regulators introduced stricter safety measures, such as upgraded weather monitoring systems. The country has worked continuously since then to improve its flight safety record.",
+      "jargon": [],
+      "views": [],
+      "importance": "worth-knowing"
+    },
+    {
+      "category": "Politics & World",
+      "title": "UK ‘can’t support’ US attack on Cuba as Trump threatens further strikes – live",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+      "published": "2026-12-29T09:54:50+00:00",
+      "summary": "Britain stated it cannot support recent American air strikes on Cuba due to a lack of legal justification. The US military launched 32 bombs targeting drone and missile facilities near Havana. In response, allies including the UK and Russia urged de-escalation and diplomatic dialogue.",
+      "why_it_matters": "US military action against Cuba risks fracturing relations with key international allies and raising global tensions.",
+      "uncertainty": "The text notes it is unclear what further military action the US might take and what total damage was caused.",
+      "background": "The United States and Cuba have experienced strained relations and political opposition for decades. Washington has maintained economic sanctions on the Caribbean nation while pushing for political change.",
+      "jargon": [
+        {
+          "term": "international law",
+          "meaning": "Rules and treaties that govern how sovereign nations interact and conduct military actions."
+        },
+        {
+          "term": "precision strike",
+          "meaning": "A targeted military attack intended to damage a specific objective while limiting surrounding destruction."
+        }
+      ],
+      "views": [
+        "According to Donald Trump, the strikes were necessary to eliminate Cuban drone and missile programs threatening regional interests.",
+        "According to Miguel Díaz-Canel and British officials, the attack lacked legal justification and relied on false claims."
+      ],
+      "importance": "must-know"
+    },
+    {
+      "category": "Tech",
+      "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T01:44:59+00:00",
+      "summary": "Apple is reportedly developing AirPods with tiny built-in cameras to feed visual surroundings to Siri. Meanwhile, Meta plans to release lightweight virtual reality glasses paired with a pocket-sized battery pack. Tech giants are also readying screen-free artificial intelligence devices and hybrid gaming consoles.",
+      "why_it_matters": "Tech giants are moving beyond smartphones toward wearable gadgets powered by artificial intelligence.",
+      "uncertainty": "Rising component costs may cause release setbacks, and several featured devices remain unconfirmed by manufacturers.",
+      "background": "Tech companies have spent years trying to convince ordinary consumers to embrace wearable technology like virtual reality headsets. Many earlier devices struggled to catch on because they felt bulky, awkward, or prohibitively expensive.",
+      "jargon": [
+        {
+          "term": "Virtual reality",
+          "meaning": "A computer-generated environment experienced through a headset or glasses that makes you feel physically present there."
+        },
+        {
+          "term": "Hardware",
+          "meaning": "The physical parts and casing of an electronic device, distinct from the digital programs running inside."
+        }
+      ],
+      "views": [],
+      "importance": "just-for-fun"
+    },
+    {
+      "category": "Money",
+      "title": "Man who sofa surfed for two years calls for housing action",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c34gnz0z52jko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T07:10:17+00:00",
+      "summary": "Homelessness on the Isle of Man is often hidden away in caravans and on friends' couches. Charity Housing Matters supports roughly 650 people annually as sky-high private rents shut many residents out. Officials are now drafting a national housing plan to tackle the island's growing crisis.",
+      "why_it_matters": "Rising rental costs are quietly pushing island residents out of permanent, affordable housing.",
+      "uncertainty": "",
+      "background": "The Isle of Man is a self-governing territory that manages its own domestic laws through its parliament, Tynwald. Like many places, it relies on a combination of social housing and private landlords to keep residents sheltered.",
+      "jargon": [
+        {
+          "term": "sofa surfing",
+          "meaning": "Temporarily sleeping on couches at friends' or relatives' homes because you lack a permanent place to live."
+        },
+        {
+          "term": "brownfield sites",
+          "meaning": "Previously developed plots of land that are currently vacant, abandoned, or available for redevelopment."
+        }
+      ],
+      "views": [],
+      "importance": "worth-knowing"
+    },
+    {
+      "category": "Money",
+      "title": "Are banking hubs doing enough to fill the gap left by shuttered bank branches?",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/29/banking-hubs-bank-branch-closures-uk-high-street",
+      "published": "2026-12-29T09:00:45+00:00",
+      "summary": "Shared banking hubs are struggling to replace the thousands of traditional high street branches shuttered across the UK. A government-backed review found these shared spaces handle cash well, but stumble on complex customer tasks. Operators are testing permanent helpers and video rooms to help bridge the divide.",
+      "why_it_matters": "Closing local branches leaves millions struggling to access essential financial help and advice in person.",
+      "uncertainty": "It remains unclear whether operators will actually roll out the successful Ripley pilot model nationwide.",
+      "background": "As more people shift to digital services, traditional high street lenders have steadily closed their physical doors. In response, competing banks teamed up to fund shared storefronts where customers could still handle basic, face-to-face transactions.",
+      "jargon": [
+        {
+          "term": "banking hub",
+          "meaning": "A shared storefront where customers of different banks can handle everyday financial tasks in person."
+        },
+        {
+          "term": "power of attorney",
+          "meaning": "A legal document granting someone the authority to manage finances or decisions for another person."
+        }
+      ],
+      "views": [],
+      "importance": "worth-knowing"
+    },
+    {
+      "category": "Thailand & Asia",
+      "title": "New inter-city motorways reduce New Year traffic jams",
+      "source": "Bangkok Post",
+      "url": "https://www.bangkokpost.com/thailand/general/3379642/new-intercity-motorways-reduce-new-year-traffic-jams",
+      "published": "2026-12-29T07:41:00+00:00",
+      "summary": "",
+      "why_it_matters": "",
+      "uncertainty": "",
+      "background": "",
+      "jargon": [],
+      "views": [],
+      "importance": "just-for-fun"
+    }
+  ],
+  "briefing": {
+    "big_picture": "Global diplomacy is in focus today as allies urge calm following US air strikes on Cuba, while everyday communities navigate housing strains and shifting high-street banking services. At the same time, glimpses of future tech and updated motorways point toward gradual changes in daily life.",
+    "top_pick": 1,
+    "top_pick_why": "US military strikes on Cuba and subsequent calls for de-escalation from allies like the UK mark a major international development with broad security implications."
+  }
+}
