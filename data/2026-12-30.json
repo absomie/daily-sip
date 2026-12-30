@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T10:14:41.481503+00:00",
+  "mode": "ai",
+  "stories": [
+    {
+      "category": "Politics & World",
+      "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T07:34:28+00:00",
+      "summary": "The U.S. is holding daily talks with Cuba just two days after launching military strikes on the island. President Trump claimed a Havana shipyard was secretly building powerful attack drones that threatened American interests. However, defense analysts and several foreign allies questioned the claims, calling the military action a violation of international law.",
+      "why_it_matters": "Recent U.S. military strikes in Cuba have strained relations with global allies and heightened regional tensions.",
+      "uncertainty": "It remains unconfirmed whether Iran supplied weapons to Cuba or if the drones posed a real threat to America.",
+      "background": "The U.S. and Cuba have experienced long-standing political tensions, often involving economic sanctions and diplomatic standoffs. Recently, the U.S. applied heavy economic pressure on Cuba, including an oil blockade that worsened the island's economic crisis.",
+      "jargon": [
+        {
+          "term": "UN Security Council",
+          "meaning": "A primary group within the United Nations responsible for maintaining global peace and international security."
+        },
+        {
+          "term": "Oil blockade",
+          "meaning": "An effort to stop oil shipments from entering a country to put pressure on its economy."
+        }
+      ],
+      "views": [
+        "Supporters say the strikes were necessary self-defense against Cuban facilities building dangerous attack drones.",
+        "Critics say Cuba poses no threat and that the U.S. strikes violated international law."
+      ]
+    },
+    {
+      "category": "Politics & World",
+      "title": "Russian attacks on Ukraine kill at least one, trap miners underground",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
+      "published": "2026-12-30T09:10:03+00:00",
+      "summary": "Russian attacks hit Ukraine just hours before a temporary New Year ceasefire was set to begin. The strikes triggered widespread blackouts, trapping over 200 miners underground in central Ukraine. At least one person died and several others were injured during the overnight bombardment.",
+      "why_it_matters": "Heavy Russian strikes are disrupting power infrastructure right before a temporary holiday truce.",
+      "uncertainty": "",
+      "background": "Russia and Ukraine have been engaged in a war for nearly five years. The United States recently helped negotiate short holiday truces and prisoner exchanges between the two countries.",
+      "jargon": [
+        {
+          "term": "Ceasefire",
+          "meaning": "A temporary pause in fighting agreed upon by opposing sides in a conflict."
+        },
+        {
+          "term": "Blackout",
+          "meaning": "A complete loss of electrical power across a city or region."
+        }
+      ],
+      "views": []
+    },
+    {
+      "category": "Tech",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T03:43:45+00:00",
+      "summary": "Hackers stole secret code behind two of Google's newest artificial intelligence models over Christmas. An attacker used stolen employee credentials to break into a digital testing platform. Google blocked further access and reported no customer data was compromised during the incident.",
+      "why_it_matters": "Even major tech giants are vulnerable to code theft as cyber-attacks against AI firms increase.",
+      "uncertainty": "The identity of the hacker responsible for the breach remains unknown.",
+      "background": "Tech companies closely guard the code for their advanced artificial intelligence models to maintain a competitive edge. Cyber-attacks targeting tech firms have become increasingly frequent as AI systems become more sophisticated.",
+      "jargon": [
+        {
+          "term": "Distillation",
+          "meaning": "Extracting information from an advanced AI model to build or improve a simpler one."
+        },
+        {
+          "term": "Credential",
+          "meaning": "Information such as a password used to verify a user's identity and gain system access."
+        }
+      ],
+      "views": []
+    },
+    {
+      "category": "Money",
+      "title": "A look at the U.S. economy in 2026",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6088814/a-look-at-the-u-s-economy-in-2026",
+      "published": "2026-12-28T09:49:46+00:00",
+      "summary": "",
+      "why_it_matters": "",
+      "uncertainty": "",
+      "background": "",
+      "jargon": [],
+      "views": []
+    },
+    {
+      "category": "Money",
+      "title": "If 2026 was the year of living dangerously, 2027 looks like a straight choice between boom and bust | Larry Elliott",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/30/2026-2027-boom-bust-investment-ai-climate-risks-global-financial-crisis",
+      "published": "2026-12-30T08:00:15+00:00",
+      "summary": "Despite crude oil soaring past $100 a barrel following Middle East conflict, the global economy avoided a recession. Artificial intelligence boosted growth, supplying up to a quarter of recent British economic expansion. However, analysts warn that massive AI spending might trigger a market crash in 2027.",
+      "why_it_matters": "Unrealistic financial expectations around artificial intelligence could trigger a major global economic crash.",
+      "uncertainty": "It remains unclear whether massive AI investment will continue driving growth or trigger an economic crash.",
+      "background": "Tech companies are pouring massive sums into artificial intelligence to boost productivity and compete globally. While this spending drives recent economic growth, rapid speculation can create financial bubbles if profits fall short.",
+      "jargon": [
+        {
+          "term": "Black swan",
+          "meaning": "An unexpected, rare event that causes severe consequences and seems obvious only in hindsight."
+        },
+        {
+          "term": "Soft landing",
+          "meaning": "A situation where economic growth slows gradually without dropping into a recession."
+        }
+      ],
+      "views": []
+    },
+    {
+      "category": "Thailand & Asia",
+      "title": "Chinese banks tighten payment controls after AI-powered cyberattacks, sources say",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/east-asia/china-banks-payment-controls-ai-cyberattacks-6742801",
+      "published": "2026-12-30T08:51:44+00:00",
+      "summary": "Hackers recently siphoned millions of yuan from businesses by abusing automated bank payment systems in China. The attackers planted malware in corporate software to send fraudulent transfer requests straight to lenders without human oversight. In response, major Chinese banks are now bringing back manual checks and urging clients to tighten security.",
+      "why_it_matters": "Automated business payment systems can let cybercriminals bypass human review, forcing banks to bring back manual checks.",
+      "uncertainty": "It remains unconfirmed how artificial intelligence was used or exactly how much money was stolen.",
+      "background": "Many businesses link their internal software directly to financial institutions to process payments automatically. This system speeds up transactions but skips human verification during routine transfers. Consequently, compromised account credentials allow cybercriminals to drain funds unnoticed.",
+      "jargon": [
+        {
+          "term": "Enterprise Resource Planning (ERP)",
+          "meaning": "Business software used to manage daily operations, including accounting and payment routines."
+        },
+        {
+          "term": "Malware",
+          "meaning": "Malicious software created by hackers to secretly access systems and manipulate commands."
+        }
+      ],
+      "views": []
+    }
+  ]
+}
