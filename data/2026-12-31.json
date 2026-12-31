@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T09:58:17.604754+00:00",
+  "mode": "ai",
+  "stories": [
+    {
+      "category": "Politics & World",
+      "title": "Dozens feared dead after avalanche buries Kashmir village",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T09:34:08+00:00",
+      "summary": "A massive avalanche has completely buried a remote Himalayan village following days of relentless snowfall. Local officials fear around 60 residents may have died in the disaster. Blocked mountain passes and severe weather are forcing emergency teams to attempt rescues on foot.",
+      "why_it_matters": "Harsh winter storms can swiftly isolate high-altitude mountain communities and turn deadly when rescue routes freeze over.",
+      "uncertainty": "The official death toll remains unconfirmed as emergency teams struggle to reach the buried village.",
+      "background": "The remote valley sits high in the mountains and is frequently cut off during extreme winter weather. Because of its isolated position near the border, reaching it requires traveling over high mountain passes that easily become impassable.",
+      "jargon": [
+        {
+          "term": "Line of Control",
+          "meaning": "A heavily guarded military border separating the Indian- and Pakistani-administered parts of Kashmir."
+        }
+      ],
+      "views": [],
+      "importance": "worth-knowing"
+    },
+    {
+      "category": "Politics & World",
+      "title": "Households warned energy bills will not drop much in April due to cost of grid upgrades",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/money/2026/dec/31/households-warned-energy-bills-will-not-drop-much-in-april-over-cost-of-grid-upgrades",
+      "published": "2026-12-31T09:14:13+00:00",
+      "summary": "Any relief on British energy bills this spring is expected to be nearly wiped out. While global fuel costs are easing, huge expenses to upgrade the power grid will keep bills high. Typical household costs may only drop by 1% in April.",
+      "why_it_matters": "British households hoping for cheaper utility bills soon will see little financial relief.",
+      "uncertainty": "",
+      "background": "Britain's energy regulator sets a price cap to limit what suppliers can charge per unit of gas and power. Geopolitical tensions and older infrastructure have kept these household energy costs elevated.",
+      "jargon": [
+        {
+          "term": "price cap",
+          "meaning": "A government-regulated maximum price suppliers can charge for each unit of gas and electricity."
+        },
+        {
+          "term": "electricity grid",
+          "meaning": "The network of towers, cables, and equipment that delivers power from generators to homes."
+        }
+      ],
+      "views": [],
+      "importance": "must-know"
+    },
+    {
+      "category": "Tech",
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T07:20:23+00:00",
+      "summary": "Chinese cars are officially locked out of the American market until at least 2042 under a newly signed law. The bipartisan measure also blocks vehicle technology and imports from countries like Russia and Iran. Separately, fresh tariffs on imported refined copper are scheduled to begin in January.",
+      "why_it_matters": "America is aggressively blocking foreign technology and materials to protect domestic industries and security.",
+      "uncertainty": "It remains uncertain which specific copper derivatives will be targeted by additional duties in coming weeks.",
+      "background": "Existing tariffs had already kept Chinese automakers largely out of the American market. However, growing concerns over connected vehicle technology and domestic jobs prompted lawmakers to pursue full legal prohibitions. This escalates trade disputes between the world's two largest economies despite recent public pledges of cooperation.",
+      "jargon": [
+        {
+          "term": "Tariff",
+          "meaning": "A government tax placed on imported goods to make foreign products more expensive."
+        },
+        {
+          "term": "Refined copper",
+          "meaning": "Purified copper processed for commercial use in industrial manufacturing and electronics."
+        }
+      ],
+      "views": [],
+      "importance": "must-know"
+    },
+    {
+      "category": "Money",
+      "title": "Household energy bills forecast to fall in spring - but by just 1%",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T09:21:59+00:00",
+      "summary": "Wholesale energy prices are finally starting to ease, but household bills will barely budge. A predicted spring price drop will shave off less than one percent. Most of those wholesale savings are eaten by the rising cost of grid upgrades.",
+      "why_it_matters": "High energy costs are here to stay for a while despite falling wholesale prices.",
+      "uncertainty": "Energy UK cautioned that the predicted spring price drop is not guaranteed due to volatile gas markets.",
+      "background": "Regulators periodically adjust energy limits to reflect what suppliers pay to buy power. International conflicts can disrupt global fuel shipments, which rapidly drives up power expenses for consumers.",
+      "jargon": [
+        {
+          "term": "price cap",
+          "meaning": "The maximum rate energy suppliers can charge customers per unit of power."
+        },
+        {
+          "term": "wholesale energy",
+          "meaning": "Gas and electricity bought in bulk by suppliers before delivery to homes."
+        }
+      ],
+      "views": [],
+      "importance": "worth-knowing"
+    },
+    {
+      "category": "Money",
+      "title": "FTSE 100 heads for 10% gain in 2026; Oil price jumps 5% as Trump ‘weighs fresh attacks on Iran’ - business live",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates",
+      "published": "2026-12-31T09:34:59+00:00",
+      "summary": "Old-school businesses helped London shares beat global markets and head toward a ten percent annual gain. Meanwhile, oil prices jumped over five percent after reports that the White House may strike Iran. Fresh American copper tariffs also pushed up commodity markets on the final trading day.",
+      "why_it_matters": "Geopolitical conflicts and trade tariffs can quickly shift global commodity prices and market fortunes.",
+      "uncertainty": "It is unconfirmed whether President Trump will actually approve renewed military strikes against Iran.",
+      "background": "The FTSE 100 tracks the largest companies listed on the London Stock Exchange. Unlike tech-heavy indexes, it is packed with older industries like mining, banking, and energy. That makes its performance especially sensitive to global trade policies and international conflicts.",
+      "jargon": [
+        {
+          "term": "FTSE 100",
+          "meaning": "A benchmark index tracking the 100 largest companies traded on the London Stock Exchange."
+        },
+        {
+          "term": "Tariff",
+          "meaning": "A government tax placed on imported goods coming from another country."
+        }
+      ],
+      "views": [],
+      "importance": "worth-knowing"
+    },
+    {
+      "category": "Thailand & Asia",
+      "title": "Holiday traffic accidents and fatalities down sharply so far",
+      "source": "Bangkok Post",
+      "url": "https://www.bangkokpost.com/thailand/general/3380164/holiday-traffic-accidents-and-fatalities-down-sharply-so-far",
+      "published": "2026-12-31T07:59:00+00:00",
+      "summary": "",
+      "why_it_matters": "",
+      "uncertainty": "",
+      "background": "",
+      "jargon": [],
+      "views": [],
+      "importance": "worth-knowing"
+    }
+  ],
+  "briefing": {
+    "big_picture": "Today's updates center on household finances and global trade shifts, highlighting that expected relief on spring energy bills will be minimal. Meanwhile, major international developments range from new import bans on foreign vehicles to market movements in oil and metals.",
+    "top_pick": 1,
+    "top_pick_why": "It offers an upfront look at household budgets, explaining why anticipated drops in energy costs will barely reduce upcoming bills."
+  }
+}
