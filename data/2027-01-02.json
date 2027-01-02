@@ -1,0 +1,149 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T09:57:07.506217+00:00",
+  "mode": "ai",
+  "stories": [
+    {
+      "category": "Politics & World",
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-02T09:33:32+00:00",
+      "summary": "The US dropped one of its most powerful non-nuclear bombs on an Iranian naval base. Joint American and Israeli airstrikes targeted military commanders, missile sites, and defense systems across Iran. Tehran responded by launching strikes at targets across the Middle East.",
+      "why_it_matters": "Direct US and Israeli attacks on Iran have drastically escalated military conflicts across the Middle East.",
+      "uncertainty": "The condition of Iran's supreme leader and the exact extent of ground damage remain unconfirmed.",
+      "background": "Tensions between Iran, Israel, and the United States have deepened after months of failed diplomacy. The current war escalated nearly a year ago following a joint attack that killed Iran's former supreme leader.",
+      "jargon": [
+        {
+          "term": "MOAB",
+          "meaning": "A massive, extremely powerful American non-nuclear bomb designed to create a wide blast wave."
+        },
+        {
+          "term": "Centcom",
+          "meaning": "The branch of the US military responsible for managing operations across the Middle East."
+        }
+      ],
+      "views": [
+        "US officials say the strikes were necessary to prevent Iran from obtaining a nuclear weapon.",
+        "Iranian leaders say the attacks demand a crushing military response against targets in the region."
+      ],
+      "importance": "must-know"
+    },
+    {
+      "category": "Politics & World",
+      "title": "Trump says ‘50-50’ chance Iran’s supreme leader killed as US and Israel launch wave of attacks – live",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+      "published": "2027-01-02T09:38:21+00:00",
+      "summary": "A massive wave of US and Israeli airstrikes recently targeted top Iranian officials across several cities. Donald Trump estimated a strong chance that Iran's supreme leader was killed in the attacks. Reports also indicate a former Iranian nuclear negotiator died during the military strikes.",
+      "why_it_matters": "Escalating military strikes could dramatically destabilize Iran's political leadership during an ongoing war.",
+      "uncertainty": "The exact fate of Iran's supreme leader remains officially unconfirmed following the latest airstrikes.",
+      "background": "Tensions escalated into open war after an earlier strike killed Iran's previous supreme leader. His son took over the position following that attack but has remained out of public view.",
+      "jargon": [
+        {
+          "term": "Supreme Leader",
+          "meaning": "The highest political and religious authority in Iran's government system."
+        },
+        {
+          "term": "Strait of Hormuz",
+          "meaning": "A strategically vital oil shipping channel located between the Persian Gulf and the Gulf of Oman."
+        }
+      ],
+      "views": [],
+      "importance": "worth-knowing"
+    },
+    {
+      "category": "Tech",
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T07:20:23+00:00",
+      "summary": "Washington just blocked Chinese vehicles and related technology from entering the American market until at least 2042. Lawmakers cited national security risks and domestic job protection despite existing high tariffs already halting most sales. President Trump also announced new tariffs on copper imports, causing Shanghai copper prices to jump sharply.",
+      "why_it_matters": "The US is locking out foreign vehicles and taxing metal imports over security and economic fears.",
+      "uncertainty": "It is unclear what specific foreign trade negotiations or additional copper derivative tariffs will follow.",
+      "background": "Tariffs are taxes placed on foreign goods to make imported products more expensive and shield local businesses. Washington and Beijing have faced ongoing trade disputes over economic competition and national security concerns.",
+      "jargon": [
+        {
+          "term": "Tariff",
+          "meaning": "A tax imposed by a government on goods imported from other nations."
+        },
+        {
+          "term": "Protectionist measures",
+          "meaning": "Government policies that restrict international trade to shield domestic industries from foreign competition."
+        }
+      ],
+      "views": [],
+      "importance": "worth-knowing"
+    },
+    {
+      "category": "Money",
+      "title": "Energy bills rise for millions as price cap jumps by 26%",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T10:43:50+00:00",
+      "summary": "Wholesale gas costs driven up by conflict have pushed British domestic energy rates up by 26%. The government is issuing a £100 relief payment to millions of affected households. However, charities warn this limited aid will not prevent rising debt during cold months.",
+      "why_it_matters": "Spiking winter energy bills will strain household budgets despite temporary government payments.",
+      "uncertainty": "Energy price cap forecasts beyond April remain highly speculative.",
+      "background": "Regulators set price caps to limit what energy suppliers can charge households on standard tariffs. When global wholesale fuel costs change, these caps are updated, directly impacting monthly home heating bills.",
+      "jargon": [
+        {
+          "term": "price cap",
+          "meaning": "A maximum limit on the rates energy suppliers can charge consumers for standard tariffs."
+        },
+        {
+          "term": "variable tariff",
+          "meaning": "An energy payment plan where rates can increase or decrease based on market costs."
+        }
+      ],
+      "views": [],
+      "importance": "must-know"
+    },
+    {
+      "category": "Money",
+      "title": "Homebuilder sentiment about the housing market has reached a 15-year low",
+      "source": "NPR",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6082812/homebuilder-sentiment-about-the-housing-market-has-reached-a-15-year-low",
+      "published": "2027-01-01T21:52:35+00:00",
+      "summary": "Builders are constructing everything from high-end custom mansions to modest rental properties, but all of them are worried. Confidence across the home construction industry has plummeted to a 15-year low. According to NPR, homebuilders have not felt this pessimistic since the Great Recession.",
+      "why_it_matters": "homebuilders across every price point are deeply anxious about the future housing market.",
+      "uncertainty": "The text does not specify what economic factors are driving this decline in builder optimism.",
+      "background": "Homebuilder sentiment reflects how optimistic construction companies are about selling houses. The Great Recession was a severe global economic downturn that caused massive disruptions across the real estate sector.",
+      "jargon": [
+        {
+          "term": "Homebuilder sentiment",
+          "meaning": "A measure of how optimistic construction companies feel about selling future homes."
+        },
+        {
+          "term": "Great Recession",
+          "meaning": "A severe economic crisis in the late 2000s that heavily damaged the real estate market."
+        }
+      ],
+      "views": [],
+      "importance": "worth-knowing"
+    },
+    {
+      "category": "Thailand & Asia",
+      "title": "New Year traffic accidents down more than 20%",
+      "source": "Bangkok Post",
+      "url": "https://www.bangkokpost.com/thailand/general/3380626/new-year-traffic-accidents-down-more-than-20",
+      "published": "2027-01-02T07:35:00+00:00",
+      "summary": "Thailand saw road accidents drop by more than 20% during the initial New Year travel period. Speeding was the primary cause of crashes, with motorcycles being the most frequently involved vehicles. Officials reported 165 fatalities during the initial days of the safety campaign.",
+      "why_it_matters": "Holiday travel in Thailand is seeing significantly fewer traffic injuries and deaths this year.",
+      "uncertainty": "Final casualty figures for the full holiday period remain incomplete as the monitoring campaign continues.",
+      "background": "Thailand closely monitors road safety during major holiday periods when heavy traffic fills highways connecting cities to provinces. These busy travel windows traditionally bring higher risk, leading authorities to run nationwide road safety campaigns.",
+      "jargon": [
+        {
+          "term": "probation",
+          "meaning": "Legal supervision of an offender as an alternative to prison time."
+        }
+      ],
+      "views": [],
+      "importance": "just-for-fun"
+    }
+  ],
+  "briefing": {
+    "big_picture": "Major geopolitical developments dominate today's headlines following joint U.S. and Israeli airstrikes in Iran and new U.S. trade restrictions. Meanwhile, everyday finances are taking a hit with British households seeing sharp energy bill increases alongside record-low homebuilder confidence.",
+    "top_pick": 3,
+    "top_pick_why": "It directly impacts millions of household budgets with a 26% hike in domestic energy bills."
+  }
+}
